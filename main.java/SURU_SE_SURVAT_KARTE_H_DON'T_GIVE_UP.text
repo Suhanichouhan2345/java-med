@@ -1,0 +1,1123 @@
+                              // [21/11/2025]
+
+    public class Main {
+    public static void main(String[] args){
+        System.out.println("DON'T GIVE UP RADHE RADHE BOL OR KAAM SURU KAR JAY SHREE RAM ");
+    }
+}
+-------------------------------------------
+
+import java.util.Scanner;
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println(" Enter a string :  ");
+        Scanner sc = new Scanner(System.in);
+        String str = sc.nextLine();
+        System.out.println(str);
+    }
+}
+-------------------------------------------
+
+import java.util.Scanner;
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println(" Enter a string :  ");
+        Scanner sc = new Scanner(System.in);
+        char str = sc.next().charAt(0);  // numbering zero se chalo hoti h
+        System.out.println(str);
+    }
+}
+
+outpute :
+ Enter a string :  
+uma
+u
+------------------------------------------
+import java.util.Scanner;
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println(" Enter your age and check Eligible for vode or Note !!");
+        Scanner sc = new Scanner(System.in);
+        int age = sc.nextInt();
+        if(age>=18){
+            System.out.println(" Eligible for vote");
+        } else {
+            System.out.println(" Beta thode bade ho jaoa");
+        }
+    }
+}
+
+outpute :
+ Enter your age and check Eligible for vode or Note !!
+12
+ Beta thode bade ho jaoa
+-----------------------------------------------
+
+import java.util.Scanner;
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println(" Write a number to check postive or negative !!");
+        Scanner sc= new Scanner(System.in);
+        int number = sc.nextInt();
+        if(number>0){
+            System.out.println(" POSITIVE NUMBER ");
+        } else {
+            System.out.println(" NEGATIVE NUMBER ");
+
+        }
+    }
+}
+
+outpute:
+ Write a number to check postive or negative !!
+-12
+ NEGATIVE NUMBER 
+ ----------------------------------------------------
+ public class Main {
+
+    public static void main(String[] args) {
+        int marks = =78;
+        if(marks > 80){
+            System.out.println(" TOPPER HO BHAI TU [ A ]");
+        } else if (marks > 70) {
+            System.out.println(" NOT BAD [B]");
+        } else if(marks>60){
+            System.out.println("THIK-THAK");
+        } else if (marks>50){
+            System.out.println(" IMPROVEMENT KE NEED H");
+        } else if (marks>40){
+            System.out.println("FAIL HOTE HOTE BACHA MUMMY SE MILWANA");
+        } else {
+            System.out.println(" BETA PADHE CHOD KR BACKCHODI KAR PADHE TARE BASS KE BAAT NHI !! ");
+        }
+    }
+}
+
+outpte: 
+ NOT BAD [B]
+ ---------------------------------------------
+ public class Main {
+
+    public static void main(String[] args) {
+        int num = 58;
+
+        if(num%8==0 && num%7==0 || num%5==0 ){
+            System.out.println("divisible");
+        }  else {
+            System.out.println("not divisible ");
+        }
+    }
+}
+outpte: 
+not divisible 
+---------------------------------------
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a Character: ");
+        char ch=sc.next().charAt(0);
+        if (ch>='A' && ch<='Z') {
+            System.out.println("Upper Case");
+            
+        }else if (ch>='a' && ch<='z') {
+            System.out.println("Lower Case");
+            
+        }else{
+            System.out.println("Number or symbols");
+        }
+        
+    }
+}
+outpute :
+Enter a Character: 
+E
+Upper Case
+-------------------------------------------
+                                                    [H.W OF THIS DAY]
+ import java.util.Scanner;
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println("ENTER A NUMBEER TO CHECK EVEAN OR ODD ");
+        Scanner sc = new Scanner(System.in);
+        int num = sc.nextInt();
+        if(num%2==0){
+            System.out.println(" yess it is evean number");
+        } else {
+            System.out.println(" it is odd number ");
+        }
+    }
+}  
+outpute:                                                 
+ENTER A NUMBEER TO CHECK EVEAN OR ODD 
+13
+ it is odd number 
+ -------------------------------------------------
+
+ import java.util.Scanner;
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println("ENTER A AGE TO CHECL MAJE OR MINNNER  ");
+        Scanner sc = new Scanner(System.in);
+        int age= sc.nextInt();
+        if(age<18){
+            System.out.println(" minnor age");
+        } else {
+            System.out.println(" majaor age ");
+        }
+    }
+}
+outpute:
+ENTER A AGE TO CHECL MAJE OR MINNNER  
+90
+ majaor age 
+ -------------------------------------
+
+ import java.util.Scanner;
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println("ENTwhER LEAP YEAR : ");
+        Scanner sc = new Scanner(System.in);
+        int leap= sc.nextInt();
+        if(leap%4==0 && leap%leap!=0){
+            System.out.println(" leap year");
+        } else {
+            System.out.println(" it is not a leap year ");
+        }
+    }
+}
+outpute:
+ENTER LEAP YEAR : 
+2025
+ it is not a leap year 
+ ---------------------------------------------
+
+ public class Main {
+
+    public static void main(String[] args) {
+        int num1 = 55;
+        int num2 = 66;
+        if(num1==num2){
+            System.out.println(" both number is equal");
+        } else if (num1>num2){
+            System.out.println("num1 is greater then num2");
+        } else{
+            System.out.println("num2 is greater then num1");
+        }
+    }
+}
+outpute:
+num2 is greater then num1
+---------------------------------------------------
+
+public class Main {
+
+    public static void main(String[] args) {
+        char ch = 'A';
+        ch =Character.toLowerCase(ch);
+        if(ch == 'a' || ch == 'e' || ch == 'i' || ch =='o' || ch == 'u'){
+            System.out.println(" this is vowel :" + ch);
+        }
+        else {
+            System.out.println("this is not a vowel : " + ch );
+        }
+    }
+}
+outpute:
+this is vowel :a
+__________________________________________________________________________________________________________________________________
+
+                                      //  [22/11/25]
+
+ public class Main {
+    public static void main(String[] args) {
+        int num1 = 90;
+        int num2 = 80;
+        char opreater =  '=';
+        switch(opreater){
+            case '+': 
+            System.out.println("addtion :" + (num1 + num2));
+            break;
+           case '*': 
+            System.out.println("addtion :" + (num1 * num2));
+            break;
+
+        
+        case '-':
+        
+            System.out.println(" multiplication :" + (num1-num2));
+            break;
+        
+        case '/' :
+            
+                System.out.println("divide :" + (num1/num2));
+                break;
+            default:
+                {
+                   System.out.println("unvalid chocie"); 
+                }
+    }
+}
+}
+
+   outpute:
+   unvalid chocie                                  
+-------------------------------------------
+                                                        //H.W OF THIS DAY 
+ import java.util.Scanner;
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.println(" ROOM SERVICES : 1");
+        System.out.println("FOOD SERVICES : 2");
+        System.out.println("FITNESS ACESS : 3 ");
+        System.out.println(" CHECKOUT : 4");
+        System.out.println(" ENTER YOUR CHOSE");
+        int Hoteal = sc.nextInt();
+        switch(Hoteal){
+            case 1:
+            System.out.println(" ROOM SERVICES ");
+           System.out.println("ROOM BOKING : 1");
+           System.out.println(" ROOM CLEANING: 2");
+           System.out.println("LUNDARY : 3");
+           int room = sc.nextInt();
+           switch (room) {
+            case 1:
+                  System.out.println("ROOM BOKING ");
+                break;
+           case 2:
+                  System.out.println("ROOM CLEANING ");
+                break;
+           case 3:
+                  System.out.println("LUNDARY");
+                break;
+           
+            default:
+                System.out.println("invalid chose , try once again THANKU");
+                break;
+           }
+           break;
+           case 2:
+            System.out.println(" FOOD SERVICES ");
+           System.out.println("BREKFAST : 1");
+           System.out.println(" LUNCH: 2");
+           System.out.println("DINNNER: 3");
+           System.err.println(" ENTER YOU CHOICE");
+           int food = sc.nextInt();
+           switch (food) {
+            case 1:
+                  System.out.println("BREKFAST ");
+                break;
+           case 2:
+                  System.out.println("LUNCH ");
+                break;
+           case 3:
+                  System.out.println("DINNER ");
+                break;
+           
+            default:
+                System.out.println("invalid chose , try once again THANKU");
+                break;
+           }
+           break;
+           case 3:
+            System.out.println("  Fitness Services ");
+           System.out.println("SWIMING POOL ACCES  : 1");
+           System.out.println(" GYM ACCES: 2");
+           System.out.println("ENTER YOUR CHOICE");
+           int  Fitness_Services = sc.nextInt();
+           switch ( Fitness_Services) {
+            case 1:
+                  System.out.println("SWIMING POOL ACCES   ");
+                break;
+           case 2:
+                  System.out.println("GYM ACCES ");
+                break;
+          
+            default:
+                System.out.println("OTHER");
+                break;
+           }
+           break;
+           case 4 :
+             System.out.println("CHECKOUT !!!!!");
+                break;
+            default: {
+                System.out.println("INVALID CHOICES");
+            }
+
+        }
+        System.out.println(" THANKU VISITE AGAIN '-'");
+                System.out.println(" HAVE A GOOD DAY !!");
+
+    }
+    
+}
+ 
+outpute:
+ROOM SERVICES : 1
+FOOD SERVICES : 2
+FITNESS ACESS : 3
+CHECKOUT : 4
+ENTER YOUR CHOSE 
+2
+ FOOD SERVICES 
+BREKFAST : 1
+ LUNCH: 2
+DINNNER: 3
+ ENTER YOU CHOICE
+3
+DINNER 
+ THANKU VISITE AGAIN '-'
+ HAVE A GOOD DAY !!
+------------------------------------------------
+ import java.util.Scanner;
+public class Main {
+      public static void main(String[] args) {
+
+    Scanner sc = new Scanner(System.in);
+    System.out.println("pizza (199) : 1");
+    System.out.println("burger (99) : 2");
+    System.out.println("pasta (195) : 3");
+    System.out.println("cofee (90) : 4");
+    System.out.println(" ENTER YOUT CHOICE ");
+    int choice = sc.nextInt();
+    String food = " " ;
+    int price = 0 ;
+    switch(choice){
+        case 1:
+            food = "pizza";
+            price = 199;
+            break;
+     case 2:
+            food = "burger";
+            price = 99;
+            break;
+    
+
+     case 3:
+            food = "pasta";
+            price = 195;
+            break;
+
+     case 4:
+            food = "coffe";
+            price = 90;
+            break;
+
+              default:
+                System.out.println("invalid choice , chose again");
+                break;
+    }
+
+    System.out.println("ENTER QUATITY :");
+    int quantity = sc.nextInt();
+    int total = price * quantity;
+    System.out.println(price + " * " + quantity + " : " + total);
+    System.out.println(" YOUR TOTAL BILL : " + total);
+    System.out.println(" THANKU VISITE AGAIN !!");
+
+}
+}
+
+
+outpute:
+pizza (199) : 1
+burger (99) : 2
+pasta (195) : 3
+cofee (90) : 4
+ ENTER YOUT CHOICE
+3
+ENTER QUATITY :
+5
+195 * 5 : 975
+ YOUR TOTAL BILL : 975
+ THANKU VISITE AGAIN!!
+
+                                      \\ panding onr qeution
+__________________________________________________________________________________________________________________________________
+                                                                 
+                                                          [24/11/25]
+public class Main {
+
+       public static void main(String[] args) {
+              for(int i = 1; i<=10; i++){
+                     System.out.print(" HELLOW WORLD !!");
+              }
+       }
+}
+outpute:
+HELLOW WORLD !! HELLOW WORLD !! HELLOW WORLD !! HELLOW WORLD !! HELLOW WORLD !! HELLOW WORLD !! HELLOW WORLD !! HELLOW WORLD !! HELLOW WORLD !! HELLOW WORLD !!
+
+--------------------------------
+
+public class Main {
+
+       public static void main(String[] args) {
+              for(int i = 1; i<=10; i++){
+                     System.out.print(i+" ");
+              }
+       }
+}
+outpute :
+1 2 3 4 5 6 7 8 9 10 
+-----------------------------------
+
+public class Main {
+
+       public static void main(String[] args) {
+              int k = 2;
+              for (int i = 1; i <= 10; i++) {
+                     System.out.println(k + " * " + i + " = " + (k * i));
+              }
+       }
+}
+outpute:
+2 * 1 = 2
+2 * 2 = 4
+2 * 3 = 6
+2 * 4 = 8
+2 * 5 = 10
+2 * 6 = 12
+2 * 7 = 14
+2 * 8 = 16
+2 * 9 = 18
+2 * 10 = 20
+------------------------------
+
+public class Main {
+
+       public static void main(String[] args) {
+
+              for (int i = 1; i <= 10; i++) {
+                     if(i%2==0){
+                     System.out.println( i + " this is psitive");
+                     } else {
+                            System.out.println( i + " this is nageative");
+                     }
+              }
+       }
+}
+outpute:
+1 this is nageative
+2 this is psitive
+3 this is nageative
+4 this is psitive
+5 this is nageative
+6 this is psitive
+7 this is nageative
+8 this is psitive
+9 this is nageative
+10 this is psitive
+-----------------------------------------
+
+public class Main {
+
+       public static void main(String[] args) {
+              int count  = 0;
+              for(int i = 1 ; i<=10000; i++){
+                     if(i%7==0 && i%8==0){
+                            count++;
+                     } 
+              }
+              System.out.println(count);
+       }
+}
+outpute:
+178
+--------------------------------------
+
+public class Main {
+
+       public static void main(String[] args) {
+              int num1 = 90;
+              int num2 = 100;
+              int num3 = 95;
+              int largest = num1;
+              if(num2 > largest){
+                     largest = num2;
+              } else if (num3 > largest){
+                     largest = num3;
+              }
+              System.out.println(largest);
+
+       }
+}
+outpute:
+100
+----------------------------------------
+                                                       // spical qutions 
+
+   when print a even or idd number without using %
+
+   public class Main {
+ public static void main(String[] args) {
+    int n = 13;
+    if((n & 1) ==0 ){
+        System.out.println("evean number");
+    } else {
+        System.out.println(" odd number");
+    }
+ }    
+}
+
+outpute:
+odd number       
+
+// ager last main zero toh evean ;
+// last main 1 toh odd ;
+____________________________________________________________________________________________________  
+
+
+
+                                                  [26/11/25]
+
+public class Main {
+       public static void main(String[] args) {
+              int eveannumber = 0;
+              int oddnumber = 0;
+              int countevean = 0;
+              int countodd =0 ;
+              for(int i = 1; i<=100; i++){
+                     if(i%2==0){
+                      System.out.print(" " +i);
+                       countevean++;
+                      eveannumber = eveannumber+ i;
+                      
+                     }
+                     else {
+                            countodd++;
+                            oddnumber=oddnumber+i;
+                           
+                     }
+              }
+             System.out.println(" the evean sum is "+eveannumber);
+              System.out.println("the odd sum is "+oddnumber);
+             int value = eveannumber+oddnumber;
+             System.out.println( "the solution of evean or odd is :"+value);
+             System.out.println(" the evean count is :" + countevean);
+              System.out.println(" the odd count is : " + countodd);
+       }
+}
+
+outpute:
+ 2 4 6 8 10 12 14 16 18 20 22 24 26 28 30 32 34 36 38 40 42 44 46 48 50 52 54 56 58 60 62 64 66 68 70 72 74 76 78 80 82 84 86 88 90 92 94 96 98 100 the evean sum is 2550
+the odd sum is 2500
+the solution of evean or odd is :5050
+ the evean count is :50
+ the odd count is : 50
+ -----------------------
+
+ public class Main {
+
+       public static void main(String[] args) {
+              double fact = 1;
+              for(int i = 1; i<=50; i++){
+                     fact=fact*i;
+              
+           System.out.println(" the factorial is : "+i+"!"+" ="+ fact);
+              }
+       }
+}
+outpute:
+the factorial is : 1! =1.0
+ the factorial is : 2! =2.0
+ the factorial is : 3! =6.0
+ the factorial is : 4! =24.0
+ the factorial is : 5! =120.0
+ the factorial is : 6! =720.0
+ the factorial is : 7! =5040.0
+ the factorial is : 8! =40320.0
+ the factorial is : 9! =362880.0
+ the factorial is : 10! =3628800.0
+ the factorial is : 11! =3.99168E7
+ the factorial is : 12! =4.790016E8
+ the factorial is : 13! =6.2270208E9
+ the factorial is : 14! =8.71782912E10
+ the factorial is : 15! =1.307674368E12
+ the factorial is : 16! =2.0922789888E13
+ the factorial is : 17! =3.55687428096E14
+ the factorial is : 18! =6.402373705728E15
+ the factorial is : 19! =1.21645100408832E17
+ the factorial is : 20! =2.43290200817664E18
+ the factorial is : 21! =5.109094217170944E19
+ the factorial is : 22! =1.1240007277776077E21
+ the factorial is : 23! =2.585201673888498E22
+ the factorial is : 24! =6.204484017332394E23
+ the factorial is : 25! =1.5511210043330986E25
+ the factorial is : 26! =4.0329146112660565E26
+ the factorial is : 27! =1.0888869450418352E28
+ the factorial is : 28! =3.0488834461171384E29
+ the factorial is : 29! =8.841761993739701E30
+ the factorial is : 30! =2.6525285981219103E32
+ the factorial is : 31! =8.222838654177922E33
+ the factorial is : 32! =2.631308369336935E35
+ the factorial is : 33! =8.683317618811886E36
+ the factorial is : 34! =2.9523279903960412E38
+ the factorial is : 35! =1.0333147966386144E40
+ the factorial is : 36! =3.719933267899012E41
+ the factorial is : 37! =1.3763753091226343E43
+ the factorial is : 38! =5.23022617466601E44
+ the factorial is : 39! =2.0397882081197442E46
+ the factorial is : 40! =8.159152832478977E47
+ the factorial is : 41! =3.3452526613163803E49
+ the factorial is : 42! =1.4050061177528798E51
+ the factorial is : 43! =6.041526306337383E52
+ the factorial is : 44! =2.6582715747884485E54
+ the factorial is : 45! =1.1962222086548019E56
+ the factorial is : 46! =5.5026221598120885E57
+ the factorial is : 47! =2.5862324151116818E59
+ the factorial is : 48! =1.2413915592536073E61
+ the factorial is : 49! =6.082818640342675E62
+ the factorial is : 50! =3.0414093201713376E64
+------------------------------------------------------
+                              // evean factorial 
+public class Main {
+
+       public static void main(String[] args) {
+              double fact = 1;
+              for(int i = 1; i<=10; i++){
+                     if(i%2==0){
+                     fact=fact*i;
+                  System.out.println(" the factorial is : "+i+"!"+" ="+ fact);
+                     } 
+              
+    
+              }
+       }
+}
+outpute:
+the factorial is : 2! =2.0
+ the factorial is : 4! =8.0
+ the factorial is : 6! =48.0
+ the factorial is : 8! =384.0
+ the factorial is : 10! =3840.0
+-------------------------------------------------------
+
+public class Main {
+
+       public static void main(String[] args) {
+            //  int fact = 1;
+              int eveanfact=1;
+              int oddfact = 1;
+              int eveancount =0;
+              int oddcount =0;
+              for(int i = 1; i<=10; i++){
+                     if(i%2==0){
+                     eveanfact=eveanfact*i;
+                     eveancount++;
+               
+                     } else {
+                            oddfact=oddfact*i;
+                            oddcount++;
+                        
+                     }
+              }
+              System.out.println("the evan one is :"+ eveanfact);
+                  System.out.println(" the odd one is : " + oddfact);
+              int value = eveanfact+oddfact;
+              System.out.println("the value is :" + value);
+              System.out.println("the evean count is :" + eveancount);
+              System.out.println("the odd count is " + oddcount);
+             
+       }
+}
+outpute:
+the evan one is :3840
+ the odd one is : 945
+the value is :4785
+the evean count is :5
+the odd count is 5
+------------------------------------------
+public class Main {
+
+       public static void main(String[] args) {
+              int n = 2134636;
+              int i = n;
+              int count = 0;
+              for( i = n; i!=0; i/=10){
+                     count++;
+              }
+              System.out.println(count);
+       }
+}
+outpte:
+7
+------------------------------------
+public class Main {
+
+       public static void main(String[] args) {
+              int n = 2134636;
+              int i = n;
+              int count = 0;
+              for( i = n; i!=0; i/=100){
+                     count++;
+              }
+              System.out.println(count);
+       }
+}
+
+outpute:
+4
+--------------------------------
+public class main1 {
+
+    public static void main(String[] args) {
+         int n  = 123;
+         int revers  =0;
+         int revers1 =0;
+         int count =0;
+         for (int i = n; i!=0; i/=100){
+         count++;
+         }
+        if(count%2==1){
+            System.out.println("YOUR HALF NUMBER IS :"+ (count-0.5));
+        } else if(count<2) {
+            System.out.println("YOUR HALF NUMBER IS :"+"0.5");
+        } else if(count == 2){
+            System.out.println("YOUR HALF NUMBER IS :"+"1.5");
+        } else  {
+            System.out.println("YOUR HALF NUMBER IS :"+count);
+        }
+        
+    }
+}
+------------------
+
+public class main1 {
+
+    public static void main(String[] args) {
+         int n  = 123123;
+         int revers  =0;
+         int revers1 =0;
+         int count =0;
+         int value =0;
+          for (int j = n; j!=0; j/=10){
+            value++;}
+         for (int i = n; i!=0; i/=100){
+         count++;
+
+         }
+         
+
+           if(count%2==1){
+        if(count%2==1){
+            System.out.println("YOUR HALF NUMBER IS :"+ (count-0.5));
+        }
+        }  else {
+         if(count<2) {
+            System.out.println("YOUR HALF NUMBER IS :"+"0.5");
+        } else if(count == 2){
+            System.out.println("YOUR HALF NUMBER IS :"+"1.5");
+        } else  {
+            System.out.println("YOUR FULL HALF NUMBER IS :"+count);
+        }
+    }
+    }
+}
+
+--------------------------
+public class Main {
+
+    public static void main(String[] args) {
+         int n  =12345;
+         int count =0;
+         for (int i = n; i!=0; i/=10){
+         count++;
+         }
+         int half = count /= 2.0;
+         if(count%2==1){
+             System.out.println(half+0.5);
+         } else {
+          System.out.println(half);
+         }
+    
+    }
+}
+----------------------------------
+
+                        //palidom number 
+
+public class Main {
+
+    public static void main(String[] args) {
+        int  n = 121;
+        int temp = n;
+        int revers = 0;
+        for(int i =n; i!=0; i/=10){
+            int digit = i%10;
+            revers= revers*10+digit;
+
+        }
+        if(temp==revers){
+        System.out.println("yes" + revers);
+        } else {
+            System.out.println("galat h");
+        }
+    }
+}
+
+----------------------------------------
+
+public class Main {
+
+    public static void main(String[] args) {
+        int n = 29;
+        boolean isPrime = true;
+        for(int i = 2; i<n; i++){
+            if(n%i==0){
+                isPrime = false;
+                break;
+            }
+        }
+        if(isPrime){
+            System.out.println("yes");
+        } else {
+            System.out.println("no");
+        }
+    }
+}
+------------------------------------
+
+                             // ARMSTONRG NUMBER 
+
+public class Main {
+
+   public static void main(String[] args) {
+      int number = 153;
+      int temp = number ;
+      int originalnumber = number ;
+      int result = 0;
+      int n0ofdogot = 0;
+      while(temp!=0){
+         n0ofdogot++;
+         temp/=10;
+      }
+      temp = number;
+      while(temp!=0){
+         int digit = temp%10;
+         result = result+(int)Math.pow(digit,n0ofdogot);
+         temp/=10;
+      }
+      if(result == originalnumber){
+         System.out.println(" yes ");
+      } else {
+         System.out.println(" no");
+      }
+   }
+}
+-------------------------------------------
+
+// countt palidom prime nhumber 
+public class Main {
+
+   public static void main(String[] args) {
+int count  =0;
+      for(int i = 1; i<=200; i++){
+         
+         int original = i;
+               int revers = 0;
+         for(int j = i; j!=0; j/=10){
+            int digit = j%10;
+            revers = revers*10 + digit;
+         }
+         if(revers==original){
+            boolean isPrime = true;
+            for(int k =2; k<=original/2; k++){
+               if(original%k==0){
+             isPrime = false;
+             break;
+               }
+            
+            }
+             if(isPrime){
+               count++;
+               }
+            }
+      }
+       System.out.print(count + " ");
+   }
+}
+-------------------------------
+public class Main {
+
+    public static void main(String[] args) {
+      
+        for(int i = 1; i<=100; i++){
+              int sum = 0;
+        for(int j = 1; j<i/2; j++){
+            if(i%j==0){
+                sum+=i;
+                }
+            }
+            if(sum==i){
+            System.out.println(i);
+            }
+        }
+    }
+}
+--------------------------------------------
+
+                                         //stronge number 
+
+public class Main {
+
+    public static void main(String[] args) {
+        int n = 145;
+        int temp = n;
+        int sum = 0;
+       while(temp!=0){
+            int digit = temp%10;
+
+            int fact = 1;
+            for(int k = 1; k<=digit; k++){
+                fact*=k;
+            }
+            sum = sum + fact;
+            temp/=10;
+        }
+        if(sum==n){
+            System.out.println(" yes " + sum);
+        } else {
+            System.out.println( " no");
+        }
+    }
+}
+-------------------------------------------------
+                                    // Automorpich number 
+
+public class main1 {
+
+    public static void main(String[] args) {
+        int n = 76;
+        int temp = n; 
+        int mod = 1;
+        int square = n * n;
+        while (temp != 0) {
+            mod*=10;
+            temp/=10;
+        }
+        System.out.println(mod);
+        int digit = square  % mod ;
+        if(digit == n ){
+            System.out.print(" " + "yes" + " " + digit );
+        } else {
+            System.out.println(" no ");
+        }
+    }
+}
+---------------------------------------
+                                   // Harshad number 
+public class Main {
+
+    public static void main(String[] args) {
+        int n = 18;
+        int temp = n;
+        int sum = 0;
+        while (temp!=0) {
+            int digit = temp%10;
+            temp /=10;
+            sum = sum + digit;
+        }
+      if(n%sum==0){
+        System.out.println(" yes ");
+      } else {
+        System.out.println(" no ");
+      }
+    }
+ }
+--------------------------------------
+
+public class Main {
+
+    public static void main(String[] args) {
+        int n = 89;
+        int temp = n;
+        int noofdigit = 0;
+        int original = n;
+        int result = 0;
+        while (temp!=0) {
+            noofdigit++;
+            temp/=10;
+        }
+         temp=n;
+        while (temp!=0) {
+            int digit = temp %10;
+            result = result+(int)Math.pow( digit , noofdigit);
+            noofdigit--;
+            temp/=10;
+        }
+        if(result==original){
+            System.out.println(" yes ");
+        } else {
+            System.out.println(" no ");
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

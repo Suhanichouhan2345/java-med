@@ -1,0 +1,639 @@
+public class name  {
+
+    public static void main(String[] args) {
+        int gcd = 1; 
+        int a = 20; 
+        int b = 28;
+        for(int i = 1; i <=a && i<=b ; i++){
+            if(a%i==0 && b%i==0){
+                gcd=i;
+            }
+        }
+        System.out.println(" gcd is : " + gcd);
+    }
+}
+**************************************************************************************
+public class main {
+public static void gcdid(int a , int b){
+    int gcd = 1; 
+    for(int i = 1; i <=a && i<=b ; i++){
+            if(a%i==0 && b%i==0){
+                gcd=i;
+            }
+        }
+return gcd;
+}
+    public static void main(String[] args) {
+        
+        int a = 20; 
+        int b = 28;
+        int result =  gcdid( a , b );
+        System.out.println( " result is : " + result);
+    }
+}
+________________________________________________________________________________________________________
+
+public class main1 {
+
+    public static void main(String[] args) {
+        boolean isPrime = true;
+        int n = 17;
+        for(int i = 2; i<=n/2; i++){
+            if(n%i==0){
+                isPrime = false ;
+                break;
+            }
+        }
+        if(isPrime){
+            System.out.println(" yes ");
+        } else {
+            System.out.println(" no ");
+        }
+    }
+}
+**************************************************************
+public class main {
+    public static String prime( int n){
+        boolean isPrime = true ;
+        for(int i = 2; i<=n/2 ; i++){
+        if(n%i==0){
+            isPrime = false;
+            break;
+        }
+        }
+        return isPrime? " yes " : " no " ;
+    }
+
+    public static void main(String[] args) {
+        int n = 17;
+        String result = prime(n);
+        System.out.println( " result is " + result); 
+    }
+}
+_____________________________________________________________________
+
+public class main1 {
+
+    public static void main(String[] args) {
+        int n =  12;
+        int count = 0;
+        for(int i = 1; i<=n ; i++){
+            if(n%i==0){
+                count++;
+            }
+        }
+System.out.println( " count is : " + count);
+    }
+}
+***************************************************************
+public class main {
+ public static int countis(int n){
+    int count = 0;
+    for(int i = 1; i<=n; i++){
+        if(n%i==0){
+            count++;
+        }
+    }
+    return count;
+ }
+    public static void main(String[] args) {
+        int n = 12;
+        int result = countis( n);
+        System.out.println( " result is : " + result );
+    }
+}
+___________________________________________________________________
+
+public class main1 {
+
+    public static void main(String[] args) {
+        int n = 10;
+        for(int i = 2 ; i<=n ; i++){
+            boolean isPrime = true;
+        
+        for(int j = 2 ; j<=i/2; j++){
+            if(i%j==0) {
+isPrime = false ;
+break;
+            }
+        }
+        if(isPrime){
+            System.out.println(i + " ");
+}
+        }
+
+    }
+    
+}
+*******************************************************************
+|||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+________________________________________________________________________________________________________
+public class main {
+
+    public static void main(String[] args) {
+        int a = 15; 
+        int b = 20;
+        int gcd = 1;
+        for (int i = 1 ; i<=a && i<=b; i++){
+            if(a%i==0 && b%i==0){
+               gcd=i;
+            }
+        }
+        int lcm = (a * b)/ gcd;
+        System.out.println(" lcm is : " + lcm );
+    }
+}
+*****************************************************
+
+public class main1 {
+public static int lcmis(int a, int b){
+    int gcd = 1;
+    for (int i = 1; i<=a && i<=b ; i++){
+    if(a%i==0 && b%i==0){
+    gcd = i;
+    }
+    
+    }
+int lcm = ( a* b )/ gcd;
+System.out.println( lcm);
+return gcd;
+}
+    public static void main(String[] args) {
+        int a = 15; 
+        int  b = 20;
+        
+    }
+}
+
+_______________________________________________________
+
+public class main1 {
+public static void main(String[] args) {
+    
+    int sum = 0;
+    for(int  i = 123; i!=0; i/=10){
+        sum = sum +i%10;
+    }
+    System.out.println( sum + " " );
+}
+
+    
+}
+***********************************************************************
+public class main {
+public static int sumis(int n ){
+     int sum = 0;
+    for( int i = n; n!=0; n/=10){
+    int digit = n%10;
+    sum = sum+digit;
+
+    }  
+
+return sum;
+    
+}
+    public static void main(String[] args) {
+        int n = 123;
+       
+    int result = sumis( n );
+    System.out.println( result);
+}
+} 
+______________________________________________________________________________________
+public class main1 {
+
+    public static void main(String[] args) {
+        int n = 123;
+        int revers = 0; 
+        for(int i = n ; i!=0; i/=10){
+            int digit = i %10;
+            revers = revers * 10 + digit ;
+
+        }
+        System.out.println(" original number is " + n );
+        System.out.println(" revers is " +  revers );
+
+    }
+}
+************************************************************************************
+public class main {
+public static int revers(int n){
+    int revers =0;
+    for(int i =n ; i!=0; i/=10 ){
+        int digit = i %10;
+       revers = revers*10+digit;
+    }
+    return revers;
+}
+    public static void main(String[] args) {
+        int n = 123;
+         int  result = revers( n);
+         System.out.println(" result is " + result);
+    }
+}
+_______________________________________________________________________________
+public class main1 {
+
+    public static void main(String[] args) {
+        int n = 121;
+        int revers = 0; 
+        for(int i = n ; i!=0; i/=10){
+            int digit = i %10;
+            revers = revers * 10 + digit ;
+
+        }
+        if (n == revers){
+            System.out.println( " yes " + revers);
+        } else {
+            System.out.println( " no " + revers );
+        }
+
+    }
+}
+********************************************************************************
+public class main {
+public static int paldrom(int n){
+    int revers = 0;
+    for(int i =n ; i!=0; i/=10){
+        int digit = i%10;
+        revers = revers * 10 + digit;
+    } if( n == revers ){
+        System.out.println( " yes " + revers );
+
+    } else { 
+        System.out.println( " no " + revers );
+    }
+    return revers;
+}
+    public static void main(String[] args) {
+        int n = 121;
+       int result = paldrom( n);
+       System.out.println( result);
+
+    }
+}
+___________________________________________________________________
+public class main1 {
+    public static void main(String[] args) {
+    int n = 12345;
+    int count = 0;
+    for(int i = n; i!=0; i/=10){
+        count++;
+    }
+    System.out.println( " count  is : " + count);
+}
+}
+****************************************************************
+public class main {
+
+public static int countis(int n ){
+    int count = 0;
+for(int i = n; i!=0; i/=10){
+    count++;
+}
+return count;
+}
+public static void main(String[] args) {
+    int n = 12345;
+    int result =  countis( n );
+    System.out.println( " RESULT IS " + result);
+}
+}
+_____________________________________________________________________________________________________
+public class main1 {
+public static void main(String[] args) {
+    int exp = 5; 
+    int base = 2;
+    int result = 1;
+    for(int i = 1; i<=exp ; i++){
+   result = result * base;
+}
+System.out.println( result );
+}
+
+}
+*****************************************************************************************************************
+public class main {
+ public static  int power(int exp, int base){
+    int result = 1;
+    for(int i = 1; i<=exp; i++){
+        result *=base;
+    }
+   return result;
+ }
+    public static void main(String[] args) {
+        int exp = 5;
+        int base = 2;
+        int result1 =power( exp, base);
+        System.out.println(result1);
+    }
+}
+_____________________________________________________________________
+
+
+    public class main1 {
+
+    public static void main(String[] args) {
+        int n= 7;
+        int a =0;
+        int b = 1;
+        System.out.println( a);
+        System.out.println( b);
+        for(int i= 1; i<=n; i++){
+            int c = a+b;
+            System.out.println( c );
+            a = b;
+            b = c;
+        }
+    }
+}
+***********************************************************
+
+public class main {
+ public static void power(int n){
+     int a =0;
+        int b = 1;
+        System.out.println( a);
+        System.out.println( b);
+        for(int i= 1; i<=n; i++){
+            int c = a+b;
+            System.out.println( c );
+            a = b;
+            b = c;
+            }
+    }
+
+    public static void main(String[] args) {
+        
+        int n= 7;
+       
+        power( n);
+        
+    }
+}
+
+_____________________________________________________________________
+
+public class main {
+
+    public static void main(String[] args) {
+        int n = 6; 
+        int sum = 0;
+        for(int i = 1; i<=n/2; i++){
+            if(n%i==0){
+                sum+=i;
+            }
+        }
+            if(n==sum){
+                System.out.println(" yes it is perfect number ");
+            } else{
+                 System.out.println(" yes it is perfect number ");
+            }
+
+        
+    }
+}
+*********************************************************************
+public class main1 {
+ public static  int perfectno(int n){
+    int sum = 0;
+    for( int i = 1; i<=n/2; i++){
+        if(n%i==0){
+            sum+=i;
+        }
+    }if(n==sum){
+        System.out.println( " yes it is perfect number ");
+    } else {
+         System.out.println( " yes it is perfect number ");
+    }
+    return sum;
+ }
+    public static void main(String[] args) {
+        int n = 6;
+        perfectno( n);
+    }
+}
+_______________________________________________________________________________
+
+public class main {
+
+    public static void main(String[] args) {
+        int n = 5;
+        int sum  =0;
+        for(int i = 1; i<=n ; i++){
+          
+                sum+=i;
+            }
+        
+        System.out.println( sum);
+    }
+}
+**************************************************************
+public class main1 {
+public static int naturalsum(int n){
+    int sum = 0;
+    for(int i = 1 ; i<=n; i++){
+        sum+=i;
+    }
+    return sum;
+}
+    public static void main(String[] args) {
+        int n = 5;
+        int result = naturalsum(n);
+        System.out.println( "  the perfect number is " + result );
+
+    }
+}
+________________________________________________________
+public class main {
+
+    public static void main(String[] args) {
+        int n  = 5;
+        int fact = 1;
+        for(int i =1; i<=n; i++){
+            fact *=i;
+        }
+        System.out.println( fact);
+
+    }
+}
+***************************************************************
+public class main1 {
+
+    
+    public static int factno(int n ){
+        int fact = 1;
+        for(int i = 1 ; i<=n ; i++ ){
+            fact*=i;
+        }
+        return fact;
+    }
+    public static void main(String[] args) {
+        int n = 5;
+        int result =  factno( n );
+        System.out.println(" the factorial is " + result);
+
+    }
+}
+_____________________________________________________________________
+
+public class main {
+    public static void main(String[] args) {
+        int a = 9, b = 16;
+
+        int x = a, y = b;
+        while (y != 0) {
+            int temp = y;
+            y = x % y;
+            x = temp;
+        }
+
+        System.out.println(x == 1); 
+    }
+}
+***********************************************************************
+
+
+
+
+//////////////////////////////////////////////////////////////////////////
+
+
+
+
+
+
+
+__________________________________________________________________________
+public class main1 {
+public static void main(String[] args) {
+    int n = 6;
+    int a = 1 , b = 1 , c = 0;
+   
+
+        for(int  i = 3 ; i<=n; i++){
+        
+            c = a + b;
+            a = b;
+            b = c; }
+        
+        System.out.println(c);
+    
+}
+    
+    
+        
+    
+}
+
+******************************************
+public class main {
+
+    public static int output( int n ){
+        int a = 1 , b = 1 , c = 0;
+        for(int i = 3; i<=n; i++){
+            c = a + b;
+            a = b;
+            b =c;
+        }
+        return c;
+    }
+    public static void main(String[] args) {
+        int n = 6;
+        int result = output(  n );
+        System.out.println( " result is "  + result);
+    }
+    
+}
+______________________________________________________
+public class main {
+
+    public static void main(String[] args) {
+        int n = 10;
+        int sum = 0;
+        for(int i = 1; i<=n; i++){
+            if(i%2==0){
+              
+               sum +=i;
+            }
+        }
+        System.out.println(sum);
+    }
+}
+*******************************************************                                                                            
+public class main {
+   public static int eveansum(int n ){
+    int sum = 0;
+    for(int i = 0; i<=n; i++){
+        if(i%2==0){
+            sum+=i;
+
+        }
+    }
+    return sum;
+   }
+   public static void main(String[] args) {
+        int n = 10;
+        int result =eveansum(n);
+        System.out.println(" the evean sum  1 to 10 is :  " + result);
+    }
+}
+____________________________________
+public class main {
+
+    public static void main(String[] args) {
+        int number  = 153;
+        int temp = number;
+        int ori = temp;
+        int noOfDigits = 0;
+        int result = 0;
+          while (temp!=0) {
+            noOfDigits++;
+            temp/=10;
+        }
+
+        temp=number;
+        while (temp!=0) {
+            int digit=temp%10;
+            result=result+(int)Math.pow(digit, noOfDigits);
+            temp/=10;
+            
+        }
+
+         if(result==ori){
+            System.out.println("  yes it is  armstrone number ");
+         } else {
+            System.out.println( " no it is not a armstrone number ");
+         }
+    }
+}
+****************************************************************
+  
+
+
+
+
+
+
+
+
+
+
+
+

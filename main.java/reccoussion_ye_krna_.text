@@ -1,0 +1,1354 @@
+//Perfect Number using Recursion
+
+public class Main {
+    public static int sumOfDivisiors(int number, int i) {
+        if (i==number/2) {
+            return number/2; 
+        }
+        if (number%i==0){
+            return i+sumOfDivisiors(number, i+1);
+            
+        }else{
+            return sumOfDivisiors(number, i+1);
+        }
+    }
+
+    public static boolean isPerfect(int number) {
+        int result=sumOfDivisiors(number, 1);
+        return result==number;3
+        
+    }
+    public static void main(String[] args) {
+        int number = 28;
+        boolean result = isPerfect(number);
+        if (result) {
+            System.out.println("Yes it is perfect Number");
+
+        } else {
+            System.out.println(" it is not a perfect Number");
+        }
+
+    }
+}
+
+
+//Perfect Number using Recursion
+
+public class Main {
+    public static int sumOfDivisiors(int number, int i) {
+        if (i==number/2) {
+            return number/2;
+            
+        }
+        if (number%i==0) {
+            return i+sumOfDivisiors(number, i+1);
+            
+        }else{
+            return sumOfDivisiors(number, i+1);
+        }
+
+    }
+
+    public static boolean isPerfect(int number,int i) {
+        int result=sumOfDivisiors(number, i);
+        return result==number;
+
+    }
+
+    public static void main(String[] args) {
+        int number = 28;
+        int i=1;
+        boolean result = isPerfect(number,i);
+        if (result) {
+            System.out.println("Yes it is perfect Number");
+
+        } else {
+            System.out.println(" it is not a perfect Number");
+        }
+
+    }
+}
+
+
+//Strong Number using Recursion
+
+public class Main {
+    public static int factorial(int digit){
+        if (digit==0) {
+            return 1;
+            
+        }
+        return digit*factorial(digit-1);
+
+    }
+    public static int stronNumber(int number,int sum){
+        if (number==0) {
+            return sum;
+            
+        }
+        int digit=number%10;
+        int factorial=factorial(digit);
+        sum+=factorial;
+        return stronNumber(number/10, sum);
+        
+    }
+
+    public static void main(String[] args) {
+        int number=145;
+        int sum=stronNumber(number, 0);
+        if (sum==number) {
+            System.out.println("Strong Number");
+            
+        }else{
+            System.out.println("Not Strong Number");
+        }
+         
+
+    }
+}
+
+
+//Strong Number using Recursion
+
+public class Main {
+    public static int factorial(int digit){
+        if (digit==0) {
+            return 1;
+            
+        }
+        return digit*factorial(digit-1);
+
+    }
+    public static int strongNumber(int number ){
+        if (number==0) {
+            return 0;
+            
+        }
+        int digit=number%10;
+        // int factorial=factorial(digit);
+        // sum+=factorial;
+        return factorial(digit)+strongNumber(number/10);
+        
+    }
+
+    public static void main(String[] args) {
+        int number=145;
+        int sum=strongNumber(number);
+        if (sum==number) {
+            System.out.println("Strong Number");
+            
+        }else{
+            System.out.println("Not Strong Number");
+        }
+         
+
+    }
+}
+
+
+//Automorphic Number using Recursion
+
+public class Main {
+    public static boolean isAutomorphic(int number,int square){
+        if (number==0) {
+            return true;
+            
+        }
+
+        if (number%10!=square%10) {
+            return false;
+
+            
+        }
+        return isAutomorphic(number/10, square/10);
+
+
+
+    }
+
+    public static void main(String[] args) {
+        int number=76;
+        int square=number*number;
+        boolean result=isAutomorphic(number,square);
+        if (result) {
+            System.out.println("Automorphic Number");
+            
+        }else{
+            System.out.println("Not Automorphic Number");
+        }
+
+        
+    }
+}
+
+
+//Automorphic Number using Recursion
+
+public class Main {
+    public static boolean isAutomorphic(int number,int square){
+        if (number==0) {
+            return true;
+            
+        }
+
+        if (number%10==square%10) {
+            return isAutomorphic(number/10, square/10);
+
+            
+        }else{
+            return false;
+
+        }
+        
+
+
+
+    }
+
+    public static void main(String[] args) {
+        int number=76;
+        int square=number*number;
+        boolean result=isAutomorphic(number,square);
+        if (result) {
+            System.out.println("Automorphic Number");
+            
+        }else{
+            System.out.println("Not Automorphic Number");
+        }
+
+        
+    }
+}
+
+
+
+_______________________________________________________________________________________
+
+//Harshad Number using Recursion
+
+public class Main {
+
+    public static int sumOfDigits(int number) {
+        if (number == 0) {
+            return 0;
+
+        }
+
+        return (number % 10) + sumOfDigits(number / 10);
+
+    }
+
+    public static boolean isHarshad(int number) {
+        int sum = sumOfDigits(number);
+        return number % sum == 0;
+    }
+
+    public static void main(String[] args) {
+        int number = 140;
+        boolean isHarshad = isHarshad(number);
+        if (isHarshad) {
+            System.out.println("Harshad Number");
+
+        } else {
+            System.out.println("Not Harshad Number");
+        }
+
+    }
+}
+
+________________________________________________________________________________________________________________________________
+//Dissarium Number using Recursion
+public class Main {
+    public static int countDigits(int number){
+        if (number==0) {
+            return 0;
+        }
+        return 1+ countDigits(number/10);
+
+    }
+
+    public static int power(int base,int exp){
+        if (exp==0) {
+            return 1;  
+        }
+        return base*power(base, exp-1);
+    }
+
+    public static int dissarium(int number,int pos){
+        if (number==0) {
+            return 0;
+
+        }
+
+        int digit=number%10;
+        int sum=power(digit, pos);
+        return sum+ dissarium(number/10, pos-1);
+    }
+    public static boolean isDissarium(int number){
+
+        int result=dissarium(number, countDigits(number));
+        return result==number;
+
+    }
+
+    public static void main(String[] args) {
+        int number=89;
+        if (isDissarium(number)) {
+            System.out.println("Yes it is a Dissarium Number ");
+            
+        }else{
+            System.out.println("No it is not a Dissarium Number ");
+        }
+
+        
+    }
+}
+
+
+
+//Armstrong Number using Recursion
+public class Main {
+    public static int countDigits(int number){
+        if (number==0) {
+            return 0;    
+        }
+        return 1+ countDigits(number/10);
+    }
+    public static int power(int base,int exp){
+        if (exp==0) {
+            return 1;
+            
+        }
+        return base*power(base, exp-1);
+
+    }
+
+    public static int armstrong(int number,int pos){
+        if (number==0) {
+            return 0;
+            
+        }
+
+        int digit=number%10;
+        int sum=power(digit, pos);
+        return sum+ armstrong(number/10, pos);
+    }
+    public static boolean isarmstrong(int number){
+
+        int result=armstrong(number, countDigits(number));
+        return result==number;
+
+    }
+
+    public static void main(String[] args) {
+        int number=153;
+        if (isarmstrong(number)) {
+            System.out.println("Yes it is a armstrong Number ");
+            
+        }else{
+            System.out.println("No it is not a armstrong Number ");
+        }
+
+        
+    }
+}
+_____________________________________________________________________________________________________
+
+//Kaprekar Number using Recursion
+public class Main {
+    public static int countDigits(int number){
+        if (number==0) {
+            return 0;
+            
+        }
+        return 1+ countDigits(number/10);
+
+    }
+
+    public static int power(int base,int exp){
+        if (exp==0) {
+            return 1;
+            
+        }
+        return base*power(base, exp-1);
+
+    }
+
+    public static boolean isKaprekar(int num){
+        if (num==1) {
+            return true;
+            
+        }
+        int sqaure=num*num;
+        int digits=countDigits(sqaure);
+
+        for (int i = 1; i <digits; i++) {
+            int divisor=power(10, i);
+            int right=sqaure%divisor;
+            int left=sqaure/divisor;
+
+            if (right!=0 && (left+right)==num) {
+                return true;
+                
+            }
+            
+        }
+        return false;
+
+
+    }
+
+    public static void main(String[] args) {
+        int number=297;
+        if (isKaprekar(number)) {
+            System.out.println("Yes it is a Kaprekar Number ");
+            
+        }else{
+            System.out.println("No it is not a Kaprekar Number ");
+        }
+
+        
+    }
+}
+
+__________________________________________________________________________
+
+//Spy Number using Recursion
+public class Main {
+
+    public static int digitSum(int num) {
+        if (num == 0) {
+            return 0;
+
+        }
+        return (num % 10) + digitSum(num / 10);
+
+    }
+    public static int digitProduct(int num) {
+        if (num == 0) {
+            return 1;
+
+        }
+        return (num % 10) * digitProduct(num / 10);
+
+    }
+
+    public static void main(String[] args) {
+        int number=123;
+        int sum=digitSum(number);
+        int product=digitProduct(number);
+        if (sum==product) {
+            System.out.println("It is a Spy Number");
+            
+        }else{
+            System.out.println("It is not a Spy Number");
+        }
+        
+    }
+
+}
+
+______________________________________________________________________________________--
+//Spy Number using Recursion
+public class Main {
+
+    public static int digitSum(int num) {
+        if (num == 0) {
+            return 0;
+
+        }
+        return (num % 10) + digitSum(num / 10);
+
+    }
+    public static int digitProduct(int num) {
+        if (num == 0) {
+            return 1;
+
+        }
+        return (num % 10) * digitProduct(num / 10);
+
+    }
+    public static boolean isSpy(int num){
+        int sum=digitSum(num);
+        int product=digitProduct(num);
+        return sum==product;
+
+
+    }
+
+
+    public static void main(String[] args) {
+        int number=123;
+        boolean result=isSpy(number);
+        
+        if (result) {
+            System.out.println("It is a Spy Number");
+            
+        }else{
+            System.out.println("It is not a Spy Number");
+        }
+        
+    }
+
+}
+
+//Spy Number using Recursion
+public class Main {
+
+    public static int digitSum(int num) {
+        if (num == 0) {
+            return 0;
+
+        }
+        return (num % 10) + digitSum(num / 10);
+
+    }
+    public static int digitProduct(int num) {
+        if (num == 0) {
+            return 1;
+
+        }
+        return (num % 10) * digitProduct(num / 10);
+
+    }
+    public static boolean isSpy(int num){
+        // int sum=digitSum(num);
+        // int product=digitProduct(num);
+        return digitSum(num)==digitProduct(num);
+
+
+    }
+
+
+    public static void main(String[] args) {
+        int number=123;
+        //boolean result=isSpy(number);
+        
+        if (isSpy(number)) {
+            System.out.println("It is a Spy Number");
+            
+        }else{
+            System.out.println("It is not a Spy Number");
+        }
+        
+    }
+
+}
+
+******************************************************************************************************************************************************************************
+//Number is Binary or Not
+
+public class Main {
+
+    public static boolean isBinary(int num) {
+        boolean isBinary = true;
+        while (num > 0) {
+            int digit = num % 10;
+            if (digit != 0 && digit != 1) {
+                isBinary = false;
+                break;
+            }
+            num /= 10;
+        }
+        return isBinary;
+
+    }
+
+    public static void main(String[] args) {
+        int num = 1010121011;
+        boolean isBinary = isBinary(num);
+        if (isBinary) {
+            System.out.println("Yes it is Binary Number");
+
+        } else {
+            System.out.println("No  it is not Binary Number");
+        }
+
+    }
+}
+
+
+//Number is Binary or Not
+
+public class Main {
+
+    public static boolean isBinary(int num) {
+        boolean isBinary = false;
+        while (num > 0) {
+            int digit = num % 10;
+            if (digit != 0 && digit != 1) {
+                 return false;
+            }
+            isBinary=true;
+            num /= 10;
+        }
+        return isBinary;
+
+    }
+
+    public static void main(String[] args) {
+        int num = 1010111011;
+        boolean isBinary = isBinary(num);
+        if (isBinary) {
+            System.out.println("Yes it is Binary Number");
+
+        } else {
+            System.out.println("No  it is not Binary Number");
+        }
+
+    }
+}
+
+
+//Decimal to Binary
+
+public class Main {
+
+    public static String decimalToBinary(int num){
+        String binary="";
+        while (num>0) {
+            int remainder=num%2;
+            binary=remainder+binary;
+            num/=2; 
+        }
+        return binary;
+        
+    }
+
+    public static void main(String[] args) {
+        int num=13;
+        String str=decimalToBinary(num);
+        System.out.println("The Binary is : "+ str);
+        
+    }
+}
+
+
+//Decimal to OCtal
+
+public class Main {
+
+    public static String decimalToOctal(int num){
+        String octal="";
+        while (num>0) {
+            int remainder=num%8;
+            octal=remainder+octal;
+            num/=8; 
+        }
+        return octal;
+        
+    }
+
+    public static void main(String[] args) {
+        int num=13;
+        String str=decimalToOctal(num);
+        System.out.println("The Octal is : "+ str);
+        
+    }
+}
+
+//Binary to Decimal
+
+public class Main {
+
+    public static int binaryToDecimal(int num) {
+        int temp = num;
+        int decimal = 0;
+        int power = 0;
+
+        while (temp > 0) {
+            int digit = temp % 10;
+            decimal += digit * Math.pow(2, power);
+            power++;
+            temp /= 10;
+
+        }
+        return decimal;
+
+    }
+
+    public static void main(String[] args) {
+        int binary = 1101;
+        int result = binaryToDecimal(binary);
+        System.out.println("The decimal Number is : " + result);
+
+    }
+}
+
+
+***********************************************************************************************************************************************************************************
+
+
+
+/Armstrong Number
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a Number: ");
+
+        int number=sc.nextInt();
+        int originalNumber=number;
+        int temp=number;
+        int noOfDigits=0;
+        int result=0;
+
+        while (temp!=0) {
+            noOfDigits++;
+            temp/=10;
+        }
+
+        temp=number;
+        while (temp!=0) {
+            int digit=temp%10;
+            result=result+(int)Math.pow(digit, noOfDigits);
+            temp/=10;
+            
+        }
+
+        if (result==originalNumber) {
+            System.out.println("It is a armstrong Number");
+            
+        }else{
+             System.out.println("It is not a armstrong Number");
+        }
+
+    }
+}
+
+
+
+
+//Perfect Number
+
+public class Main {
+
+    public static void main(String[] args) {
+        int number=28;
+        int sum=0;
+        for (int i = 1; i <=number/2; i++) {
+            if (number%i==0) {
+                sum+=i;
+                
+            }
+            
+            
+        }
+        if (sum==number) {
+                System.out.println("Perfect Number");
+                
+            }else{
+                System.out.println("not a Perfect Number");
+            }
+    }
+}
+
+
+//Perfect Number between 1 to 1000
+
+public class Main {
+
+    public static void main(String[] args) {
+        // int number=28;
+        for (int number = 1; number <= 1000; number++) {
+            int sum = 0;
+            for (int i = 1; i <= number / 2; i++) {
+                if (number % i == 0) {
+                    sum += i;
+
+                }
+
+            }
+            if (sum == number) {
+                System.out.print(number + " ");
+
+            }
+
+        }
+
+    }
+}
+
+
+//All palindrome between 1 to 1000
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println("All Palindromes are: ");
+
+        for (int number = 1; number <=1000; number++) {
+
+            int originalNumber=number;
+            int temp=number;
+            int reverse=0;
+
+            while (temp!=0) {
+                int digit=temp%10;
+                reverse=reverse*10+digit;
+                temp/=10;
+                
+            }
+            if (reverse==originalNumber) {
+                System.out.print(originalNumber+" ");
+                
+            }
+
+            
+        }
+    }
+}
+
+
+//All even palindrome between 1 to 1000 
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println("All Palindromes are: ");
+
+        for (int number = 1; number <=1000; number++) {
+
+            int originalNumber=number;
+            int temp=number;
+            int reverse=0;
+
+            while (temp!=0) {
+                int digit=temp%10;
+                reverse=reverse*10+digit;
+                temp/=10;
+                
+            }
+            if (reverse==originalNumber) {
+                if (originalNumber%2==0) {
+                    System.out.print(originalNumber+" ");
+                    
+                }
+                
+                
+            }
+
+            
+        }
+    }
+}
+
+//All prime palindrome between 1 to 1000 
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println("All Palindromes are: ");
+
+        for (int number = 2; number <= 1000; number++) {
+
+            int originalNumber = number;
+            int temp = number;
+            int reverse = 0;
+
+            while (temp != 0) {
+                int digit = temp % 10;
+                reverse = reverse * 10 + digit;
+                temp /= 10;
+
+            }
+            if (reverse == originalNumber) {
+                boolean isPrime = true;
+                for (int i = 2; i <= originalNumber / 2; i++) {
+                    if (originalNumber % i == 0) {
+                        isPrime = false;
+                        break;
+
+                    }
+
+                }
+                if (isPrime) {
+                    System.out.print(originalNumber + " ");
+
+                }
+
+            }
+
+        }
+    }
+}
+
+
+//Count prime palindrome between 2 to 1000 
+public class Main {
+
+    public static void main(String[] args) {
+        System.out.println("All Palindromes are: ");
+        int count = 0;
+
+        for (int number = 2; number <= 1000; number++) {
+
+            int originalNumber = number;
+            int temp = number;
+            int reverse = 0;
+
+            while (temp != 0) {
+                int digit = temp % 10;
+                reverse = reverse * 10 + digit;
+                temp /= 10;
+
+            }
+            if (reverse == originalNumber) {
+                boolean isPrime = true;
+                for (int i = 2; i <= originalNumber / 2; i++) {
+                    if (originalNumber % i == 0) {
+                        isPrime = false;
+                        break;
+
+                    }
+
+                }
+                if (isPrime) {
+                    count++;
+
+                }
+
+            }
+
+        }
+        System.out.println("Count is: "+ count);
+    }
+}
+
+//Strong Number
+
+public class Main {
+
+    public static void main(String[] args) {
+        int number = 145;
+        int originalNumber = number;
+        int temp = number;
+        int sum = 0;
+
+        while (temp != 0) {
+            int digit = temp % 10;
+            int fact = 1;
+
+            for (int i = 1; i <= digit; i++) {
+                fact *= i;
+
+            }
+            sum += fact;
+            temp /= 10;
+
+        }
+
+        if (sum==originalNumber) {
+            System.out.println("This is a Strong Number");
+            
+        }else{
+            System.out.println("This is not a Strong Number");
+        }
+
+    }
+}
+
+//Strong Number
+
+public class Main {
+
+    public static void main(String[] args) {
+        for (int number = 1; number <= 1000; number++) {
+            int originalNumber = number;
+            int temp = number;
+            int sum = 0;
+
+            while (temp != 0) {
+                int digit = temp % 10;
+                int fact = 1;
+
+                for (int i = 1; i <= digit; i++) {
+                    fact *= i;
+
+                }
+                sum += fact;
+                temp /= 10;
+
+            }
+
+            if (sum == originalNumber) {
+                System.out.print(originalNumber+" ");
+
+            }  
+        }
+
+    }
+}
+
+
+
+//Automorphic Number
+public class Main {
+
+    public static void main(String[] args) {
+        int number = 76;
+        int square = number * number;
+        int temp = number;
+        int digits = 0;
+        while (temp != 0) {
+            digits++;
+            temp /= 10;
+
+        }
+        int modulo = (int) Math.pow(10, digits);
+        int lastDigits = square % modulo;
+        if (lastDigits == number) {
+            System.out.println("It is a automorphic Number");
+
+        } else {
+            System.out.println("It is not a automorphic Number");
+        }
+
+    }
+}
+
+
+//Harshad Number or Niven Number
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+        int n = sc.nextInt();
+        int sum = 0;
+        int i = n;
+        while (i != 0) {
+            int digit = i % 10;
+            sum += digit;
+            i/=10;
+
+        }
+
+        // for(int i=n;i!=0;i/=10){
+        // int digit =i%10;
+        // sum+=digit;
+        // }
+
+        if (n % sum == 0) {
+            System.out.println("It is a Niven no.");
+        } else {
+            System.out.println("it is not Niven no.");
+        }
+    }
+}
+
+//Harshad Number or Niven Number
+
+import java.util.*;
+
+class Main {
+    public static void main(String[] args) {
+        // Scanner sc = new Scanner(System.in);
+        // int n = sc.nextInt();
+        for (int number = 2; number <= 1000; number++) {
+            int sum = 0;
+            int temp = number;
+            int originalNumber = number;
+            while (temp != 0) {
+                int digit = temp % 10;
+                sum += digit;
+                temp /= 10;
+
+            }
+
+            // for(int i=n;i!=0;i/=10){
+            // int digit =i%10;
+            // sum+=digit;
+            // }
+
+            if (originalNumber % sum == 0) {
+                System.out.print(originalNumber + " ");
+            }
+        }
+
+    }
+}
+
+
+//sum of count of harshad numbers from 2 to 1000 is prime or not 
+
+ 
+
+class Main {
+    public static void main(String[] args) {
+        int count = 0;
+        // Scanner sc = new Scanner(System.in);
+        // int n = sc.nextInt();
+        for (int number = 2; number <= 1000; number++) {
+            int sum = 0;
+            int temp = number;
+            int originalNumber = number;
+            while (temp != 0) {
+                int digit = temp % 10;
+                sum += digit;
+                temp /= 10;
+
+            }
+
+            // for(int i=n;i!=0;i/=10){
+            // int digit =i%10;
+            // sum+=digit;
+            // }
+
+            if (originalNumber % sum == 0) {
+                count++;
+            }
+
+        }
+        int fatrorsSum =0 ;
+            for(int i = 1 ; i<=count ; i++){
+              if(count%i==0){
+                fatrorsSum = fatrorsSum + i ;
+              }
+            }
+            boolean isPrime = true ;
+            for(int j = 2 ; j<=fatrorsSum/2 ; j++){
+                if(fatrorsSum%j==0){
+                    isPrime = false ;
+                    break ;
+                }
+            }
+            if(isPrime){
+                System.out.println("it is prime no");
+            }else{
+                System.out.println("no it is not a prime no");
+            }
+    }
+}
+
+
+
+
+//Disarium Number
+
+import java.util.Scanner;
+
+public class Main {
+
+    public static void main(String[] args) {
+        Scanner sc=new Scanner(System.in);
+        System.out.println("Enter a Number: ");
+
+        int number=sc.nextInt();
+        int originalNumber=number;
+        int temp=number;
+        int noOfDigits=0;
+        int result=0;
+
+        while (temp!=0) {
+            noOfDigits++;
+            temp/=10;
+        }
+
+        temp=number;
+        while (temp!=0) {
+            int digit=temp%10;
+            result=result+(int)Math.pow(digit, noOfDigits);
+            noOfDigits--;
+            temp/=10;
+            
+        }
+
+        if (result==originalNumber) {
+            System.out.println("It is a Disarium Number");
+            
+        }else{
+             System.out.println("It is not a Disarium Number");
+        }
+
+    }
+}
+____________________________________________________________________________________________________
+
+//Kaprekar Number
+public class Main {
+
+    public static void main(String[] args) {
+        int number=45;
+        int square=number*number;
+        int digit=0;
+        int originalNumber=number;
+        int temp=number;
+
+        //digit count 
+        while (temp!=0) {
+            digit++;
+            temp/=10;
+            
+        }
+        int divisor=(int)Math.pow(10, digit);
+        int right=square%divisor;
+        int left=square/divisor;
+        if ((left+right)==originalNumber) {
+            System.out.println("It is a kaprekar Number");
+            
+        }else{
+            System.out.println("It is not a kaprekar number");
+        }
+
+
+    }
+}
+
+
+//Fibonacci Sequence
+
+public class Main {
+
+    public static void main(String[] args) {
+        int n=10;
+        int first=0,second=1;
+        System.out.println("Fibonacci Sequence is : ");
+        for (int i = 1; i <=n; i++) {
+            System.out.print(first+" ");
+            int next=first+second;
+            first=second;
+            second=next;
+            
+        }
+    }
+}
+
+
+//Spy Number
+public class Main {
+    public static void main(String[] args) {
+        int num=1124;
+        int temp=num;
+        int sum=0;
+        int product=1;
+
+        while (temp!=0) {
+            int digit=temp%10;
+            sum+=digit;
+            product*=digit;
+            temp/=10;
+            
+        }
+        if (sum==product) {
+            System.out.println("It is a Spy Number");
+            
+        }else{
+            System.out.println("It is not a spy Number");
+        }
+    }
+
+    
+}
+
+
+// find sum of natural Numbers using method
+
+public class Main {
+    public static void sumOfNaluralNumbers(int number) {
+        int sum = 0;
+        for (int i = 1; i <= number; i++) {
+            sum += i;
+
+        }
+
+        System.out.println("Sum is : " + sum);
+
+    }
+
+    public static void main(String[] args) {
+        int number=100;
+        sumOfNaluralNumbers(number);
+
+
+
+
+    }
+}
+
+
+
+
+&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&`
+
+
+
+//area of rectangle having void return type and having different numbers of parameter
+public class Main {
+
+    public static void areaOfRectangle(){
+        int length=7;
+        int width=65;
+        int area=length*width;
+        System.out.println("Area is : "+ area);
+    }
+    public static void areaOfRectangle(int length){
+        //int length=7;
+        int width=65;
+        int area=length*width;
+        System.out.println("Area is : "+ area);
+    }
+    public static void areaOfRectangle(int length,int width){
+        //int length=7;
+       // int width=65;
+        int area=length*width;
+        System.out.println("Area is : "+ area);
+    }
+     
+    public static void main(String[] args) {.
+        int length=7;
+        int width=65;
+        areaOfRectangle();
+        areaOfRectangle(length);
+        areaOfRectangle(length,width);
+        
+
+        
+    }
+}
+
+_____________________________________________________________________________________________________________
+//area of rectangle having int return type and having different numbers of parameter
+ 
+public class Main {
+
+    public static void areaOfRectangle(){
+        int length=7;
+        int width=65;
+        int area=length*width;
+        System.out.println("Area is : "+ area);
+    }
+    public static int areaOfRectangle(int length){
+        //int length=7;
+        int width=65;
+        int area=length*width;
+        return area;
+        
+    }
+    public static int areaOfRectangle(int length,int width){
+        //int length=7;
+       // int width=65;
+        int area=length*width;
+        return area;
+    }
+     
+    public static void main(String[] args) {
+        int length=7;
+        int width=65;
+        areaOfRectangle();
+
+        int result=areaOfRectangle(length);
+        System.out.println("Area is : "+ result);
+
+        int result1=areaOfRectangle(length,width);
+        System.out.printlntln("Area is : "+ result1);
+        
+
+        
+    }
+}
+
+
+________________________________________________________________________________________________________________________________
+

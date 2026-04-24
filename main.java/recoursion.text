@@ -1,0 +1,1789 @@
+public class main {
+      public static int factorial(int number){
+        if(number==0){
+            return 1;
+        }
+        return number * factorial(number-1);
+      }
+    public static void main(String[] args) {
+        int number = 5;
+        int result = factorial(number);
+        System.out.println(" the factorial is : " + result);
+    }
+}
+______________________________________________________________
+public class main {
+    public static int fibonaci( int n){
+        if(n==0||n==1){
+            return n;
+        }
+        return fibonaci( n -1 ) + fibonaci( n - 2);
+    }
+
+    public static void main(String[] args) {
+        int n = 6;
+        int result =  fibonaci( n );
+        System.out.println(" fibonaice is " + result);
+    }
+}
+
+
+
+outpute = 8;
+
+*******************
+public class main1 {
+  public static void main(String[] args) {
+    int n = 6;
+    int a = 0;
+    int b = 1;
+    for(int i = 1; i<=n; i++){
+        int c = a + b;
+        System.out.println(c);
+        a =b;
+        b=c;
+      
+    }
+
+  }
+}
+
+recourswswion serious
+public class main {
+    public static int fibonaci(int n) {
+        if (n == 0 || n == 1) {
+            return n;
+
+        }
+        return fibonaci(n - 1) + fibonaci(n - 2);
+    }
+
+    public static void printfibonaci(int limit) {
+        for (int i = 1; i <= limit; i++) {
+            System.out.println(fibonaci(i) + " ");
+        }
+    }
+
+    public static void main(String[] args) {
+        int n = 6;
+        printfibonaci(n);
+    }
+}
+______________________________________________________________
+public class main {
+     public static int digitcount(int n){
+        if(n==0){
+            return 0;
+        }
+        return 1 +digitcount(n/10);
+        
+     }
+    public static void main(String[] args) {
+        int n = 7807689;
+         int result = digitcount( n );
+         System.out.println(" the digit count is :" + result );
+
+    }
+}
+______________________________________________________
+public class main {
+    public static int sumdigitcount(int n ){
+        if(n==0){
+            return 0;
+        }
+        return  (n%10) + sumdigitcount( n/10 );
+    }
+
+    public static void main(String[] args) {
+        int n = 12335654;
+        int result = sumdigitcount( n );
+        System.out.println(" result is " +  result );
+    }
+}
+___________________________________________________
+public class main {
+    public static int reversno(int number , int revers) {
+        if(number==0){
+            return revers;
+        }
+        int digit = number%10;
+        revers = revers*10 + digit;
+        return reversno( number /10, revers);
+
+        
+    }
+
+    public static void main(String[] args) {
+        int number = 1245;
+        int revers = 0;
+        int result = reversno( number , revers);
+        System.out.println(" original number is " +  number);
+        System.out.println(" revers number is " + result);
+
+    }
+}
+______________________________________________________________
+public class main {
+    public static int eveanno(int n) {
+        if(n ==0){
+            return 0;
+        }
+        if(n%2==0){
+         System.out.println(n + " ");
+
+        } 
+        return eveanno(n/10); 
+        
+    }
+
+    public static void main(String[] args) {
+        int n = 13;
+        int result = eveanno(n);
+        System.out.println("value print matalb evean " + result);
+    }
+}
+--------------------
+
+public class main {
+    public static int eveanno(int n) {
+        if(n ==0){
+            return 0;
+        }
+        int eveansum =0;
+        int digit = n %10;
+    
+        if(n%2==0){
+         eveansum = eveansum + digit;
+
+        } 
+        return  eveansum + eveanno(n/10); 
+        
+    }
+
+    public static void main(String[] args) {
+        int n = 12465787;
+        int result = eveanno(n);
+        System.out.println("evean sum is " + result);
+    }
+}
+_____________________________________________
+
+public class main {
+    public static int reversno(int number , int revers){
+        if(number ==0){
+            return revers;
+        }
+
+        int digit = number % 10;
+        revers = revers  * 10 + digit;
+        return reversno(number /10, revers);
+    }
+    public static boolean paliadomno(int number, int revers) {
+
+                return reversno(number , revers) == number;
+
+    }
+
+public static void main(String[] args) {
+    int number = 121;
+    int revers = 0;
+    boolean result = paliadomno(number, revers);
+   if (result){
+    System.out.println("yes it is palidam number : " + number );
+   } else {
+        System.out.println("no it is palidam number : " + number );
+
+   }
+}
+}
+_____________________________________________
+public class main {
+    public static int sumofdivisor(int number , int i){
+        if(i>number/2){
+            return 0;
+        }
+        if(number%i==0){
+            return i + sumofdivisor(number , i+1);
+        } else {
+              return sumofdivisor(number , i+1);
+        }
+    } 
+    public static boolean perfectno(int number,int i){
+          return i + sumofdivisor(number , i+1) == number;
+    }
+
+    public static void main(String[] args) {
+        int number = 78;
+        int i = 1;
+     boolean result = perfectno(number,i);
+     if(result){
+        System.out.println(" yes ");
+     } else {
+        System.out.println( "  no ");
+     }
+      
+    }
+}
+_____________________________________________
+public class main {
+    public static boolean isAutomorphicno(int number , int saquare){
+        if(number==0){
+            return true;
+        }
+        if(number%10==saquare%10){
+            return isAutomorphicno( number / 10,  saquare / 10);
+        } else{
+            return false;
+        }
+    }
+
+    public static void main(String[] args) {
+        int number = 76;
+        int saquare = number * number ;
+        boolean result = isAutomorphicno( number ,  saquare);
+        if(result){
+            System.out.println(" yes it is atomerphic number : " + number);
+        } else {
+              System.out.println(" no it is atomerphic number : " + number);
+        }
+
+    }
+}
+________________________________________
+
+public class main {
+ public static int sumofdigit(int number){
+    if(number==0){
+        return 0;
+    } 
+  return (number %10)+sumofdigit( number / 10);
+ }
+ public static boolean isHarshadno(int number ){
+    return  number % sumofdigit( number) ==0;
+ }
+    public static void main(String[] args) {
+        int number = 140;
+        boolean result = isHarshadno( number );
+        if(result){
+            System.out.println(" yes it is harshad number : " + number);
+        } else {
+             System.out.println(" no it is harshad number : " + number);
+        }
+
+    }
+}
+_____________________________________________________________
+
+
+public class main {
+      public static int factoiralNumber(int digit){
+        if(digit==0){
+            return 1;
+        }
+        return digit*factoiralNumber(digit-1);
+      }
+        public static int strongeNumber(int number){
+            if(number==0){
+                return 0;
+            }
+            int digit = number%10;
+       return  factoiralNumber( digit )+strongeNumber(number/10);
+        }
+
+    public static void main(String[] args) {
+        int number = 145;
+        int sum = strongeNumber(number);
+        if(sum==number){
+            System.out.println( " Stronge number ");
+
+    } else {
+        System.out.println( " Not a Stronge number ");
+    }
+        
+    }
+}
+____________________________________________________________
+_public class main {
+     public static void squareprint(int maxRow ,   int maxcoloum){
+         if(maxRow || maxcoloum==0){
+            return 0;
+         }
+         for(int row = 1; row <= maxRow; row++){
+            for( int col = 1; col <= maxcoloum ; col++){
+                System.out.print(" * ");
+            }
+        System.out.println();
+        }
+     }
+
+    public static void main(String[] args) {
+        int maxRow = 3;
+        int maxcoloum = 3;
+        squareprint(maxRow , maxcoloum);
+    }
+}
+_____________________________--------
+//Dissarium Number using Recursion
+public class Main {
+    public static int countDigits(int number){
+        if (number==0) {
+            return 0;
+            
+        }
+        return 1+ countDigits(number/10);
+
+    }
+
+    public static int power(int base,int exp){
+        if (exp==0) {
+            return 1;
+            
+        }
+        return base*power(base, exp-1);
+
+    }
+
+    public static int dissarium(int number,int pos){
+        if (number==0) {
+            return 0;
+            
+        }
+
+        int digit=number%10;
+        int sum=power(digit, pos);
+        return sum+ dissarium(number/10, pos-1);
+    }
+    public static boolean isDissarium(int number){
+
+        int result=dissarium(number, countDigits(number));
+        return result==number;
+
+    }
+
+    public static void main(String[] args) {
+        int number=89;
+        if (isDissarium(number)) {
+            System.out.println("Yes it is a Dissarium Number ");
+            
+        }else{
+            System.out.println("No it is not a Dissarium Number ");
+        }
+
+        
+    }
+}
+
+
+
+//Armstrong Number using Recursion
+public class Main {
+    public static int countDigits(int number){
+        if (number==0) {
+            return 0;
+            
+        }
+        return 1+ countDigits(number/10);
+
+    }
+
+    public static int power(int base,int exp){
+        if (exp==0) {
+            return 1;
+            
+        }
+        return base*power(base, exp-1);
+
+    }
+
+    public static int armstrong(int number,int pos){
+        if (number==0) {
+            return 0;
+            
+        }
+
+        int digit=number%10;
+        int sum=power(digit, pos);
+        return sum+ armstrong(number/10, pos);
+    }
+    public static boolean isarmstrong(int number){
+
+        int result=armstrong(number, countDigits(number));
+        return result==number;
+
+    }
+
+    public static void main(String[] args) {
+        int number=153;
+        if (isarmstrong(number)) {
+            System.out.println("Yes it is a armstrong Number ");
+            
+        }else{
+            System.out.println("No it is not a armstrong Number ");
+        }
+
+        
+    }
+}
+
+
+//Kaprekar Number using Recursion
+public class Main {
+    public static int countDigits(int number){
+        if (number==0) {
+            return 0;
+            
+        }
+        return 1+ countDigits(number/10);
+
+    }
+
+    public static int power(int base,int exp){
+        if (exp==0) {
+            return 1;
+            
+        }
+        return base*power(base, exp-1);
+
+    }
+
+    public static boolean isKaprekar(int num){
+        if (num==1) {
+            return true;
+            
+        }
+        int sqaure=num*num;
+        int digits=countDigits(sqaure);
+
+        for (int i = 1; i <digits; i++) {
+            int divisor=power(10, i);
+            int right=sqaure%divisor;
+            int left=sqaure/divisor;
+
+            if (right!=0 && (left+right)==num) {
+                return true;
+                
+            }
+            
+        }
+        return false;
+
+
+    }
+
+    public static void main(String[] args) {
+        int number=297;
+        if (isKaprekar(number)) {
+            System.out.println("Yes it is a Kaprekar Number ");
+            
+        }else{
+            System.out.println("No it is not a Kaprekar Number ");
+        }
+
+        
+    }
+}
+
+
+//Spy Number using Recursion
+public class Main {
+
+    public static int digitSum(int num) {
+        if (num == 0) {
+            return 0;
+
+        }
+        return (num % 10) + digitSum(num / 10);
+
+    }
+    public static int digitProduct(int num) {
+        if (num == 0) {
+            return 1;
+
+        }
+        return (num % 10) * digitProduct(num / 10);
+
+    }
+
+    public static void main(String[] args) {
+        int number=123;
+        int sum=digitSum(number);
+        int product=digitProduct(number);
+        if (sum==product) {
+            System.out.println("It is a Spy Number");
+            
+        }else{
+            System.out.println("It is not a Spy Number");
+        }
+        
+    }
+
+}
+
+
+//Spy Number using Recursion
+public class Main {
+
+    public static int digitSum(int num) {
+        if (num == 0) {
+            return 0;
+
+        }
+        return (num % 10) + digitSum(num / 10);
+
+    }
+    public static int digitProduct(int num) {
+        if (num == 0) {
+            return 1;
+
+        }
+        return (num % 10) * digitProduct(num / 10);
+
+    }
+    public static boolean isSpy(int num){
+        int sum=digitSum(num);
+        int product=digitProduct(num);
+        return sum==product;
+
+
+    }
+
+
+    public static void main(String[] args) {
+        int number=123;
+        boolean result=isSpy(number);
+        
+        if (result) {
+            System.out.println("It is a Spy Number");
+            
+        }else{
+            System.out.println("It is not a Spy Number");
+        }
+        
+    }
+
+}
+
+//Spy Number using Recursion
+public class Main {
+
+    public static int digitSum(int num) {
+        if (num == 0) {
+            return 0;
+
+        }
+        return (num % 10) + digitSum(num / 10);
+
+    }
+    public static int digitProduct(int num) {
+        if (num == 0) {
+            return 1;
+
+        }
+        return (num % 10) * digitProduct(num / 10);
+
+    }
+    public static boolean isSpy(int num){
+        // int sum=digitSum(num);
+        // int product=digitProduct(num);
+        return digitSum(num)==digitProduct(num);
+
+
+    }
+
+
+    public static void main(String[] args) {
+        int number=123;
+        //boolean result=isSpy(number);
+        
+        if (isSpy(number)) {
+            System.out.println("It is a Spy Number");
+            
+        }else{
+            System.out.println("It is not a Spy Number");
+        }
+        
+    }
+
+}
+_________________________________________________
+
+
+public class main1 {
+
+    public static void printCol(int col) {
+        if (col==0) {
+            return;
+        }
+        System.out.print(" * ");
+        printCol(col - 1);
+    }
+
+    public static void printRow(int row, int maxRow) {
+        if (row > maxRow) {
+            return;
+        }
+        printCol(maxRow-row+1);
+        System.out.println();
+        printRow(row + 1, maxRow);
+    }
+
+    public static void main(String[] args) {
+        int maxRow = 5;
+        printRow(1, maxRow);
+    }
+}
+
+
+-----------------------------------------
+public class main1 {
+
+    public static void printCol(int col, int maxCol) {
+        if (col > maxCol) {
+            return;
+        }
+        System.out.print(" * ");
+        printCol(col + 1, maxCol);
+    }
+
+    public static void printRow(int row, int maxRow) {
+        if (row < 1) {
+            return;
+        }
+        printCol(1, row);
+        System.out.println();
+        printRow(row - 1, maxRow);
+    }
+
+    public static void main(String[] args) {
+        int maxRow = 5;
+        printRow(maxRow, maxRow);
+    }
+}
+
+ *   *   *   *  
+ *   *   *
+ *   *
+ *
+
+ -------------------------
+ public class main {
+public static void printcol(int col , int maxcol){
+    if(col > maxcol){
+        return;
+    }
+    System.out.print( col + "  ");
+    printcol(col + 1, maxcol);
+}
+
+
+     public static void printrow( int row , int maxrow){
+        if(row < 1){
+            return;
+        }
+        printcol( 1,row);
+        System.out.println();
+        printrow(row- 1, maxrow);
+     }
+    public static void main(String[] args) {
+        int maxrow = 5;
+        printrow(maxrow,maxrow);
+             
+    }
+}
+public class main {
+public static void printcol(int col , int maxcol){
+    if(col > maxcol){
+        return;
+    }
+    System.out.print( col + "  ");
+    printcol(col + 1, maxcol);
+}
+
+
+     public static void printrow( int row , int maxrow){
+        if(row < 1){
+            return;
+        }
+        printcol( 1,row);
+        System.out.println();
+        printrow(row- 1, maxrow);
+     }
+    public static void main(String[] args) {
+        int maxrow = 5;
+        printrow(maxrow,maxrow);
+             
+    }
+}
+
+1  2  3  4  5  
+1  2  3  4  
+1  2  3  
+1  2  
+1  
+
+
+ ___________________________________________________
+
+
+     public class main {
+    public static void printcol(int col , int maxcol){
+        if( col > maxcol){
+            return;
+        } 
+        System.out.print(" * ");
+        printcol( col +1  , maxcol);
+    }
+
+    public static void printrow(int row , int maxrow , int maxcol){
+        if(row > maxrow){
+            return ;
+        }
+         printcol(1  , maxcol);
+         System.out.println();
+         printrow(row+1, maxrow , maxcol);
+    }
+
+    public static void main(String[] args) {
+        int maxrow = 3;
+        int maxcol = 3;
+        printrow( 1, maxrow , maxcol);
+    }
+}
+
+ *  *  * 
+ *  *  * 
+ *  *  * 
+
+ _______________________________________
+
+ public class main {
+    public static void printspace(int space , int maxspace){
+        if(space > maxspace){
+            return;
+        }
+        System.out.print("  ");
+        printspace(space+1, maxspace);
+    }
+    public static void printcol(int col , int maxcol , int row , int maxrow){
+        if(col > maxcol){
+            return;
+        }
+        if(col == 1 || col == (2*row-1) || row == maxrow){
+        System.out.print("* ");
+        } else {
+            System.out.print("  ");
+        }
+        printcol(col+1, maxcol ,row, maxrow);
+    }
+ public static void printrow(int row, int maxrow){
+    if( row > maxrow){
+        return;
+    }
+    printspace(1,maxrow-row);
+    printcol(1 , 2*row-1,row, maxrow);
+    System.out.println();
+    printrow(row+1,maxrow);
+ }
+    public static void main(String[] args) {
+        int maxrow = 5;
+        printrow(1, maxrow);
+
+    }
+}
+        * 
+      *   * 
+    *       * 
+  *           * 
+* * * * * * * * * 
+
+ _________________________________________________________
+ 
+public class main {
+
+    public static void main(String[] args) {
+        int n =5;
+        for(int i = 1; i<=n; i++){
+            for(int j=1; j<=n-i; j++){
+                System.out.print(" ");
+            }
+            for(int k = 1; k<=2*i-1; k++){
+                System.out.print("*");
+            }
+         System.out.println();
+        }
+    }
+}
+
+------------------------
+public class main {
+  public static void printspace(int space, int maxspace){
+    if( space > maxspace){
+        return;
+    }
+    System.out.print(" ");
+    printspace(space+1, maxspace);
+  }
+  public static void printcol(int col , int maxcol){
+    if(col > maxcol){
+        return;
+    }
+    System.out.print("*");
+    printcol(col+1,maxcol);
+  }
+ public static void printrow( int row, int maxrow){
+    if( row > maxrow){
+        return;
+    }
+    printspace(1,maxrow-row);
+    printcol(1, 2*row-1);
+    System.out.println();
+    printrow(row+1,maxrow);
+ }
+    public static void main(String[] args) {
+        int maxrow = 5;
+        printrow(1, maxrow);
+    }
+}
+    *
+   ***
+  *****
+ *******
+*********
+
+____________________________________________________
+public class main1 {
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = n; i>=1; i--){
+            for(int j = 1; j<=n-i; j++){
+                System.out.print(" ");
+            } 
+            for(int k = 1; k<=2*i-1; k++){
+                System.out.print("*");
+            }
+            System.out.println();
+        }
+    }
+
+}
+-------------------
+
+public class main {
+  public static void printspace(int space, int maxspace){
+    if(space > maxspace){
+      return;
+    }
+    System.out.print(" ");
+    printspace(space+1, maxspace);
+  }
+
+  public static void printcol(int col, int maxcol){
+    if(col > maxcol){
+      return;
+    }
+    System.out.print("*");
+    printcol(col+1, maxcol);
+  }
+ public static void printrow(int row , int maxrow){
+  if(row < 1) // if(row==0)
+  {
+    return;
+  }
+  printspace(1,maxrow-row);
+  printcol(1, 2*row-1);
+  System.out.println();
+  printrow(row - 1 , maxrow);
+
+ }
+  public static void main(String[] args) {
+    int maxrow = 5;
+    printrow(maxrow, maxrow);
+  }
+}
+
+
+
+*********
+ *******
+  *****
+   ***
+    *
+ __________________________________________________________________
+
+ public class main {
+  public static void printspace(int space, int maxspace){
+    if(space > maxspace){
+      return;
+    }
+    System.out.print(" ");
+    printspace(space+1, maxspace);
+  }
+  public static void printcol(int col, int  maxcol){
+    if(col > maxcol){
+      return;
+    }
+    System.out.print("*");
+    printcol(col+1,maxcol);
+  }
+  
+
+ public static void printrow(int row , int maxrow){
+  if(row > maxrow){
+    return;
+  }
+  printspace(1,maxrow-row);
+  printcol(1, 2*row-1);
+  System.out.println();
+ printrow(row + 1 , maxrow);
+
+ }
+ 
+public static void printlower(int row , int maxrow){
+  if(row < 1){
+    return;
+  }
+  printspace(1,maxrow-row);
+  printcol(1, 2*row-1);
+   System.out.println();
+ printlower(row - 1 , maxrow);
+
+ }
+ 
+
+   public static void main(String[] args) {
+    int maxrow = 5;
+    printrow(1, maxrow);
+    printlower(maxrow-1, maxrow);
+  }
+}
+
+    *
+   ***
+  *****
+ *******
+*********
+ *******
+  *****
+   ***
+    *
+______________________________________________________
+
+public class main {
+
+    public static void printCol(int col, int maxCol) {
+        if (col > maxCol) {
+            return;
+        }
+        System.out.print(" * ");
+        printCol(col + 1, maxCol);
+    }
+    public static void printUpar(int row, int maxRow) {
+        if (row > maxRow) {
+            return;
+        }
+        printCol(1, row);
+        System.out.println();
+        printUpar(row + 1, maxRow);
+    }
+
+
+    public static void printRow(int row, int maxRow) {
+        if (row > maxRow) {
+            return;
+        }
+        printCol(1, row);
+        System.out.println();
+        printRow(row + 1, maxRow);
+    }
+
+    public static void main(String[] args) {
+        int maxRow = 5;
+        printUpar(1,maxRow);
+        System.out.println();
+        printRow(1, maxRow);
+    }
+}
+
+ 
+ *  * 
+ *  *  * 
+ *  *  *  * 
+ *  *  *  *  * 
+
+ * 
+ *  * 
+ *  *  * 
+ *  *  *  * 
+ *  *  *  *  * 
+ _____________________________________________
+ public class main {
+
+    public static void printCol(int col, int maxCol) {
+        if (col > maxCol) {
+            return;
+        }
+        System.out.print(" * ");
+        printCol(col + 1, maxCol);
+    }
+    public static void printUpar(int row, int maxRow) {
+        if (row > maxRow) {
+            return;
+        }
+        printCol(1, row);
+        System.out.println();
+        printUpar(row + 1, maxRow);
+    }
+
+
+    public static void printRow(int row, int maxRow) {
+        if (row < 1) {
+            return;
+        }
+        printCol(1, row);
+        System.out.println();
+        printRow(row - 1, maxRow);
+    }
+
+    public static void main(String[] args) {
+        int maxRow = 5;
+        printUpar(1,maxRow);
+        printRow(maxRow-1, maxRow);
+    }
+}
+ * 
+ *  * 
+ *  *  * 
+ *  *  *  * 
+ *  *  *  *  * 
+ *  *  *  * 
+ *  *  * 
+ *  * 
+ *
+
+ ________________________________________________________________
+
+ public class main1 {
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1; i<=n; i++){
+            for(int j = 1; j<=n; j++){
+                if(i==j){
+
+                System.out.print("   ");
+                } else  {
+                    System.out.print(" * ");
+                }
+            } 
+           
+            System.out.println();
+        }
+    }
+
+}
+---------------------------------
+public class main {
+    public static void printcol(int col , int maxcol , int row){
+        if(col > maxcol){
+            return;
+        }
+        if(row==col){
+            System.out.print(" ");
+        }
+        else{
+            System.out.print("*");
+        }
+        printcol(col+1, maxcol, row);
+    }
+    public static void printrow(int row , int maxrow){
+        if(row > maxrow){
+            return;
+        }
+        printcol(1, maxrow, row);
+        System.out.println();
+        printrow(row+1,maxrow);
+    }
+
+    public static void main(String[] args) {
+        int maxrow = 5;
+          printrow(1,maxrow);
+    }
+}
+
+
+ ****
+* ***
+** **
+*** *
+**** 
+
+
+
+___________________________________________________________
+
+public class main1 {
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1; i<=n; i++){
+            for(int j = 1; j<=n; j++){
+                if(i==j||i+j==n+1){
+
+                System.out.print(" * ");
+                } else  {
+                    System.out.print("   ");
+                }
+            } 
+           
+            System.out.println();
+        }
+    }
+
+}
+-----------------------
+public class main1 {
+     public static void printspace(int space , int maxspace){
+        if(space > maxspace){
+            return;
+        }
+        System.out.print("  ");
+        printspace(space+1, maxspace);
+    }
+ public static void printcol(int col , int maxcol , int row , int maxrow){
+        if(col > maxcol){
+            return;
+        }
+         if(col==row||col+row==maxrow+1){
+                    System.out.print("  * ");
+                } else {
+                    System.out.print("   ");
+                }
+        printcol(col+1, maxcol, row , maxrow);
+    }
+    public static void printrow(int row , int maxrow){
+        if(row > maxrow){
+            return;
+        }
+        printspace(1,maxrow);
+        printcol(1, maxrow, row, maxrow);
+        System.out.println();
+        printrow(row+1,maxrow);
+    }
+
+    public static void main(String[] args) {
+        int maxrow = 5;
+          printrow(1,maxrow);
+    }
+}
+
+
+ *            * 
+     *      *    
+        *       
+     *      *    
+  *            * 
+  ______________________________________________________________
+  
+  
+  public class main1 {
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1; i<=n; i++){
+            for(int j = 1; j<=n; j++){
+                if(i==j||i+j==n+1){                    // uparwale or niche wwale main bss ek diffrance h ke ismain phale strat print h or ousmmain phale soace print harshad
+
+
+                System.out.print(" * ");
+                } else  {
+                    System.out.print("   ");
+                }
+            } 
+           
+            System.out.println();
+        }
+    }
+
+}
+  ---------------------------------
+
+public class main1 {
+public static void printspace(int space , int maxspace){
+        if(space > maxspace){
+            return;
+        }
+        System.out.print("  ");
+        printspace(space+1, maxspace);
+    }
+    public static void printcol(int col , int maxcol , int row , int maxrow){
+        if(col > maxcol){
+            return;
+        }
+         if(col==row||col+row==maxrow+1){
+                    System.out.print("   ");
+                } else {
+                    System.out.print(" * ");
+                }
+        printcol(col+1, maxcol, row , maxrow);
+    }
+    public static void printrow(int row , int maxrow){
+        if(row > maxrow){
+            return;
+        }
+          printspace(1,maxrow);
+        printcol(1, maxrow, row, maxrow);
+        System.out.println();
+        printrow(row+1,maxrow);
+    }
+
+    public static void main(String[] args) {
+        int maxrow = 5;
+          printrow(1,maxrow);
+    }
+
+}
+
+    *  *  *    
+ *     *     * 
+ *  *     *  * 
+ *     *     * 
+    *  *  *    
+
+___________________________________________________________
+
+
+  
+
+
+
+
+public class main1 {
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1; i<=n; i++){
+            for(int j = 1; j<=n; j++)// if(i==3||j==3)
+            {
+                if(i==j||i+j==n+1){
+
+                System.out.print(" * ");
+                } else  {
+                    System.out.print("   ");
+                }
+            } 
+           
+            System.out.println();
+        }
+    }
+
+}
+
+--------------------
+public class main {
+    public static void printcol(int col , int maxcol , int row , int maxrow){
+        if(col > maxcol){
+            return;
+        }
+         if((row==(maxrow/2)+1|| col==(maxrow/2)+1)// if(i==3||j==3)
+         ) {
+                    System.out.print(" * ");
+                } else {
+                    System.out.print("  ");
+                }
+        printcol(col+1, maxcol, row , maxrow);
+    }
+    public static void printrow(int row , int maxrow){
+        if(row > maxrow){
+            return;
+        }
+        printcol(1, maxrow, row, maxrow);
+        System.out.println();
+        printrow(row+1,maxrow);
+    }
+
+    public static void main(String[] args) {
+        int maxrow = 6;
+          printrow(1,maxrow);
+    }
+}
+
+       *     
+       *     
+       *     
+ *  *  *  *  *  * 
+       *     
+       *     
+
+
+
+___________________________________________
+public class main {
+
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1; i<=n; i++)
+        {
+            for(int j = 1; j<=n; j++)
+            {
+                if(i==1||i==n||j==1||j==n){
+                    System.out.print(" * ");
+                } else {
+                    System.out.print("   ");
+                }
+
+            }
+            
+            System.out.println();
+        }
+    }
+}
+
+----------------------------------
+
+public class main {
+    public static void printcol(int col , int maxcol , int row , int maxrow){
+        if(col > maxcol){
+            return;
+        }
+         if(row==1||row==maxrow||col==1||col==maxrow) {
+                    System.out.print(" * ");
+                } else {
+                    System.out.print("   ");
+                }
+        printcol(col+1, maxcol, row , maxrow);
+    }
+    public static void printrow(int row , int maxrow){
+        if(row > maxrow){
+            return;
+        }
+        printcol(1, maxrow, row, maxrow);
+        System.out.println();
+        printrow(row+1,maxrow);
+    }
+
+    public static void main(String[] args) {
+        int maxrow = 5;
+          printrow(1,maxrow);
+    }
+}
+
+ *  *  *  *  * 
+ *           * 
+ *           * 
+ *           * 
+ *  *  *  *  * 
+ ___________________________________________________
+public class main1 {
+    public static void main(String[] args) {
+        int n = 5;
+        for(int i = 1; i<=n; i++){
+            for(int j = 1; j<=n; j++){
+                if(i==1||i==n||j==1||j==n||i==j||i+j==n+1){
+                System.out.print(" * ");
+                } else  {
+                    System.out.print("   ");
+                }
+            } 
+           
+            System.out.println();
+        }
+    }
+}
+----------------------------------
+ public class main {
+    public static void printcol(int col , int maxcol , int row , int maxrow){
+        if(col > maxcol){
+            return;
+        }
+         if(row==1||row==maxrow||col==1||col==maxrow ||col==row||col+row==maxrow+1) {
+           
+                    System.out.print(" * ");
+                } else {
+                    System.out.print("   ");
+                }
+            
+        printcol(col+1, maxcol, row , maxrow);
+            
+    }
+    public static void printrow(int row , int maxrow){
+        if(row > maxrow){
+            return;
+        }
+        printcol(1, maxrow, row, maxrow);
+        System.out.println();
+        printrow(row+1,maxrow);
+    }
+
+    public static void main(String[] args) {
+        int maxrow = 5;
+          printrow(1,maxrow);
+    }
+ }
+ *  *  *  *  * 
+ *  *     *  * 
+ *     *     * 
+ *  *     *  * 
+ *  *  *  *  *
+
+____________________________________________________ 
+
+ public class main {
+    public static void printspace(int space , int maxspace){
+        if(space > maxspace){
+            return;
+        }
+        System.out.print("  ");
+        printspace(space+1, maxspace);
+    }
+    public static void printcol(int col , int maxcol , int row , int maxrow){
+        if(col > maxcol){
+            return;
+        }
+        if(col == 1 || col == (2*row-1) || row == maxrow){
+        System.out.print("* ");
+        } else {
+            System.out.print("  ");
+        }
+        printcol(col+1, maxcol ,row, maxrow);
+    }
+ public static void printrow(int row, int maxrow){
+    if( row > maxrow){
+        return;
+    }
+    printspace(1,maxrow-row);
+    printcol(1 , 2*row-1,row, maxrow);
+    System.out.println();
+    printrow(row+1,maxrow);
+ }
+    public static void main(String[] args) {
+        int maxrow = 5;
+        printrow(1, maxrow);
+
+    }
+}
+        * 
+      *   * 
+    *       * 
+  *           * 
+* * * * * * * * * 
+
+
+
+_________________________________________________
+public class main1 {
+    public static void printspace(int space , int maxspace){
+        if (space > maxspace){
+            return;
+        }
+        System.out.print("  ");
+        printspace(space+1, maxspace);
+
+    }
+    public static void printcol(int col , int macxol){
+        if(col > macxol){
+            return;
+        }
+        System.out.print(" *   ");
+        printcol(col+1, macxol);
+
+    }
+    public static void printrow(int row , int maxrow){
+      if( row ==0 ){
+        return;
+      }
+     printspace(1, maxrow-row);
+      printcol(1, row);
+      System.out.println();
+      printrow(row-1, maxrow);
+    }
+
+
+    public static void main(String[] args) {
+        int maxrow = 7;
+        printrow(maxrow-1, maxrow);
+    }
+}
+
+   *    *    *    *    *    *   
+     *    *    *    *    *   
+       *    *    *    *   
+         *    *    *   
+           *    *   
+             *   
+
+_______________________________________________________
+public class main1 {
+    public static void printspace(int space , int maxspace){
+        if (space > maxspace){
+            return;
+        }
+        System.out.print("  ");
+        printspace(space+1, maxspace);
+    }
+    public static void printcol(int col , int macxol){
+        if(col > macxol){
+            return;
+        }
+        System.out.print(" *  ");
+        printcol(col+1, macxol);
+    }
+    public static void printupper(int row , int maxrow){
+      if( row > maxrow){
+        return;
+      }
+      printspace(1, maxrow-row);
+      printcol(1, row);
+      System.out.println();
+      printupper(row+1, maxrow);
+      }
+
+    public static void printrow(int row , int maxrow){
+      if( row == 0 ){
+        return;
+      }
+      printspace(1, maxrow-row);
+      printcol(1, row);
+      System.out.println();
+      printrow(row-1, maxrow);
+      }
+    public static void main(String[] args) {
+        int maxrow = 7;
+        printupper(1, maxrow);
+        printrow(maxrow-1, maxrow);
+    }
+}
+             *  
+           *   *  
+         *   *   *  
+       *   *   *   *  
+     *   *   *   *   *  
+   *   *   *   *   *   *  
+ *   *   *   *   *   *   *  
+   *   *   *   *   *   *  
+     *   *   *   *   *  
+       *   *   *   *  
+         *   *   *  
+           *   *  
+             *  
+___________________________________________________
+public class main1 {
+    public static void printspace(int space , int maxspace){
+        if (space > maxspace){
+            return;
+        }
+        System.out.print("  ");
+        printspace(space+1, maxspace);
+    }
+    public static void printcol(int col , int macxol){
+        if(col > macxol){
+            return;
+        }
+        System.out.print(" *  ");
+        printcol(col+1, macxol);
+    }
+     public static void printrow(int row , int maxrow){
+      if( row == 0 ){
+        return;
+      }
+      printspace(1, maxrow-row);
+      printcol(1, row);
+      System.out.println();
+      printrow(row-1, maxrow);
+      }
+
+    public static void printupper(int row , int maxrow){
+      if( row > maxrow){
+        return;
+      }
+      printspace(1, maxrow-row);
+      printcol(1, row);
+      System.out.println();
+      printupper(row+1, maxrow);
+      }
+
+       public static void main(String[] args) {
+        int maxrow = 7;
+     
+        printrow(maxrow-1, maxrow);
+           printupper(1, maxrow);
+    }
+}
+  *   *   *   *   *    *  
+     *   *   *   *   *  
+       *   *   *   *  
+         *   *   *  
+           *   *  
+             *  
+             *  
+           *   *  
+         *   *   *  
+       *   *   *   *  
+     *   *   *   *   *  
+   *   *   *   *   *   *  
+ *   *   *   *   *   *   *  
+_________________________________________-
+public class main1 {
+    public static void printspace(int space , int maxspace){
+        if (space > maxspace){
+            return;
+        }
+        System.out.print("  ");
+        printspace(space+1, maxspace);
+    }
+    public static void printcol(int col , int macxol){
+        if(col > macxol){
+            return;
+        }
+        System.out.print(" *  ");
+        printcol(col+1, macxol);
+    }
+     public static void printrow(int row , int maxrow){
+      if( row > maxrow ){
+        return;
+      }
+      printspace(1, maxrow-row);
+      printcol(1, row);
+      System.out.println();
+      printupper(row+1, maxrow);
+      }
+
+    public static void printupper(int row , int maxrow){
+      if( row  == 0){
+        return;
+      }
+      printspace(1, maxrow-row);
+      printcol(1, row);
+      System.out.println();
+      printupper(row-1, maxrow);
+      }
+
+       public static void main(String[] args) {
+        int maxrow = 7;
+     
+        printrow(1, maxrow);
+        printupper(maxrow-1, maxrow);
+    }
+}
+
+             *  
+           *   *  
+             *  
+   *   *   *   *   *   *  
+     *   *   *   *   *  
+       *   *   *   *  
+         *   *   *  
+           *   *  
+             *  
+____________________________________________
+
+public class main1 {
+    public static void printspace(int space , int maxspace){
+        if (space > maxspace){
+            return;
+        }
+        System.out.print(" ");
+        printspace(space+1, maxspace);
+    }
+    public static void printcol(int col , int macxol){
+        if(col > macxol){
+            return;
+        }
+        System.out.print("*");
+        printcol(col+1, macxol);
+    }
+     public static void printrow(int row , int maxrow){
+      if( row > maxrow ){
+        return;
+      }
+      printspace(1, maxrow-row);
+      printcol(1, row);
+      System.out.println();
+      printupper(row+1, maxrow);
+      }
+
+    public static void printupper(int row , int maxrow){
+      if( row  == 0){
+        return;
+      }
+      printspace(1, maxrow-row);
+      printcol(1, row);
+      System.out.println();
+      printupper(row-1, maxrow);
+      }
+
+       public static void main(String[] args) {
+        int maxrow = 7;
+     
+        printrow(1, maxrow);
+        printupper(maxrow-1, maxrow);
+    }
+}
+      *
+     **
+      *
+ ******
+  *****
+   ****
+    ***
+     **
+      *
+
+      ____________________________________________________
+      
+      _public class main1 {
+    public static void printspace(int space , int maxspace){
+        if (space > maxspace){
+            return;
+        }
+        System.out.print(" 0 ");
+        printspace(space+1, maxspace);
+    }
+    public static void printcol(int col , int macxol){
+        if(col > macxol){
+            return;
+        }
+        System.out.print(col+"    ");
+        printcol(col+1, macxol);
+    }
+    public static void printupper(int row , int maxrow){
+      if( row  == 0){
+        return;
+      }
+      printspace(1, maxrow-row);
+      printcol(1, row);
+      System.out.println();
+      printupper(row-1, maxrow);
+      }
+     public static void printrow(int row , int maxrow){
+      if( row > maxrow ){
+        return;
+      }
+      printspace(1, maxrow-row);
+      printcol(1, row);
+      System.out.println();
+      printrow(row+1, maxrow);
+      }
+
+    
+
+       public static void main(String[] args) {
+        int maxrow = 7;
+        
+        printupper(maxrow-1, maxrow); 
+        printrow(1, maxrow);
+    }
+}
+
+
+0 1     2     3     4     5     6    
+ 0  0 1    2    3     4      5    
+ 0  0  0 1    2    3    4    
+ 0  0  0  0 1    2    3    
+ 0  0  0  0  0 1    2    
+ 0  0  0  0  0  0 1    
+ 0  0  0  0  0  0 1    
+ 0  0  0  0  0 1    2    
+ 0  0  0  0 1    2    3    
+ 0  0  0 1    2    3    4    
+ 0  0 1    2    3    4    5    
+ 0 1    2    3    4    5    6    
+1    2    3    4    5    6    7    
+
+
+__________________________________________________________________________________________________

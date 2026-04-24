@@ -1,0 +1,951 @@
+//default constructer
+
+public class main {
+
+       int x;
+       String str;
+       Integer y;
+       char ch;
+       boolean b;
+
+       public static void main(String[] args) {
+              main obj=new main();
+              System.out.println(obj.x);
+              System.out.println(obj.str);
+              System.out.println(obj.ch);
+              System.out.println(obj.y);
+              System.out.println(obj.b);
+              
+       }
+}
+_______________________________________
+
+//default constructer
+
+public class main {
+
+       int x;
+       String str;
+       Integer y;
+       char ch;
+       boolean b;
+ main(){
+    System.out.println("this no argument construtor gor called");
+ }
+       public static void main(String[] args) {
+              main obj=new main();
+              System.out.println(obj.x);
+              System.out.println(obj.str);
+              System.out.println(obj.ch);
+              System.out.println(obj.y);
+              System.out.println(obj.b);
+              
+       }
+}
+
+this no argument construtor gor called
+0
+null
+bake copy nhi hjo raha out put
+_______________________________________
+//default constructer insilization esa karna H Main method main 
+
+public class main {
+
+       int x;
+       String str;
+       Integer y;
+       char ch;
+       boolean b;
+ main(){
+    x = 90;
+    str ="AMIT SIR ";
+    y = 89;
+    ch='a';
+    b = false;
+    System.out.println("this no argument construtor gor called");
+ }
+       public static void main(String[] args) {
+              main obj=new main();
+              System.out.println(obj.x);
+              System.out.println(obj.str);
+              System.out.println(obj.ch);
+              System.out.println(obj.y);
+              System.out.println(obj.b);
+              
+       }
+}
+this no argument construtor gor called
+90
+AMIT SIR 
+a
+89
+false
+__________________________________________________________________________________________________________________________________________________________
+
+
+
+//thoda accha pichle wale se , of initilisation of values
+
+public class Person {
+    int age;
+    String name;
+
+    public void initilise(int age, String name) {
+        this.age = age;
+        this.name = name;
+
+    }
+    public void display(){
+        System.out.println("Name is : "+ name);
+        System.out.println("Age is : "+ age);
+    }
+
+    public static void main(String[] args) {
+
+        Person obj = new Person();
+        obj.initilise(27,"Amit");
+        obj.display();
+
+    }
+
+}
+
+//thoda accha pichle wale se , of initilisation of values through method
+
+class Person {
+    private int age;
+    private String name;  // data memeber 
+
+    public void initilise(int age, String name) {
+        this.age = age;
+        this.name = name;
+
+    }
+
+    public void display() {
+        System.out.println("Name is : " + name);
+        System.out.println("Age is : " + age);
+    }
+
+}
+
+public class InnerPerson {
+    public static void main(String[] args) {
+
+        Person obj = new Person();
+        obj.initilise(27,"Amit");
+        obj.display();
+
+    }
+
+}
+
+
+ //No argument Constructor
+
+public class Main {
+    int x;
+    String str;
+    Integer y;
+    char ch;
+    boolean b;
+
+    Main(){
+        x=90;
+        str="Amit";
+        y=89;
+        ch='R';
+        b=false;
+        System.out.println("The no argument Constructor got Called ");
+    }
+  
+
+    public static void main(String[] args) {
+        Main obj = new Main();//no argument Constructor got Called
+        System.out.println(obj.x);
+        System.out.println(obj.str);
+        System.out.println(obj.ch);
+        System.out.println(obj.y);
+        System.out.println(obj.b);
+
+    }
+}
+
+
+ //Parameterized Constructor and Constuctor Overloading
+
+public class Main {
+    int x;
+    int x1;
+    String str;
+    String str1;
+    Integer y;
+    char ch;
+    boolean b;
+
+    Main(){
+        x=90;
+        str="Amit";
+        y=89;
+        ch='R';
+        b=false;
+        System.out.println("The no argument Constructor got Called ");
+    }
+
+    Main(int x,String str){
+        this.x=x;
+        this.str=str;
+        y=89;
+        ch='R';
+        b=false;
+        System.out.println("The Parameterized Constructor got Called ");
+    }
+
+    Main(String str,int x){
+        this.x=x;
+        this.str=str;
+        y=89;
+        ch='R';
+        b=false;
+        System.out.println("The Parameterized Constructor got Called ");
+    }
+
+    //this is not valid because a constructor already created of same type of same order
+    // Main(String str1,int x1){
+    //     this.x=x;
+    //     this.str=str;
+    //     y=89;
+    //     ch='R';
+    //     b=false;
+    //     System.out.println("The Parameterized Constructor got Called ");
+    // }
+
+  
+
+    public static void main(String[] args) {
+        Main obj = new Main();//called no argumen constructor
+        System.out.println(obj.x);
+        System.out.println(obj.str);
+        System.out.println(obj.ch);
+        System.out.println(obj.y);
+        System.out.println(obj.b);
+
+        Main obj1 = new Main(56,"Amit");//called parameterized constructor
+        System.out.println(obj1.x);
+        System.out.println(obj1.str);
+        System.out.println(obj1.ch);
+        System.out.println(obj1.y);
+        System.out.println(obj1.b);
+
+        Main obj2 = new Main("Amit",56);//called parameterized constructor
+        System.out.println(obj2.x);
+        System.out.println(obj2.str);
+        System.out.println(obj2.ch);
+        System.out.println(obj2.y);
+        System.out.println(obj2.b);
+         
+
+    }
+}
+
+
+__________________________________________________________________________________________________________________________________________________________
+
+
+
+public class main {
+ int id; 
+ String name ;
+
+ main(int id , String name){
+   this.id= id;
+   this.name=name;
+ }
+ main(main original){
+   this.id=original.id;
+   this.name=original.name;
+ }
+ public void display(){
+   System.out.println(" the id is : " + id);
+   System.out.println(" the name is : " +  name);
+ }
+ public static void main(String[] args) {
+   main obj = new main(45,"Amit sir");
+   main obj1 = new main(45,"Amit sir");
+
+   obj.display();
+   obj1.display();
+ }
+   
+}
+
+the id is : 45
+ the name is : Amit sir
+ the id is : 45
+ the name is : Amit sir
+
+[Done] exited with code=0 in 1.296 seconds
+
+_-----------------------------------------------
+
+public class main {
+ int id; 
+ String name ;
+
+ main(int id , String name){
+   this.id= id;
+   this.name=name;
+ }
+ main(main original){
+   this.id=original.id;
+  // this.name=original.name;
+ }
+ public void display(){
+   System.out.println(" the id is : " + id);
+   System.out.println(" the name is : " +  name);
+ }
+ public static void main(String[] args) {
+   main obj = new main(45,"Amit sir");
+   main obj1 = new main(obj);
+
+   obj.display();
+   obj1.display();
+ }
+   
+}
+
+--------------------------------------------------------
+
+// static allyas run first
+
+public class main {
+ int id; 
+ String name ;
+
+ main(int id , String name){
+   this.id= id;
+   this.name=name;
+ }
+ main(main original){
+   this.id=original.id;
+  this.name=original.name;
+ }
+
+ static{
+   System.out.println(" doing broh");
+ }
+ public void display(){
+   System.out.println(" the id is : " + id);
+   System.out.println(" the name is : " +  name);
+ }
+ public static void main(String[] args) {
+   main obj = new main(45,"Amit sir");
+   main obj1 = new main(obj);
+
+   obj.display();
+   obj1.display();
+ }
+   
+}
+
+__________________________________________________________________________________________________________________________________________________________
+
+
+class Book {
+    int price;
+    String title;
+    String author;
+
+    Book() {
+        price = 90;
+        title = " tree";
+        author = "xyz";
+    }
+
+    Book(int price, String title, String author) {
+        this.price = price;
+        this.title = title;
+        this.author = author;
+      
+    }
+
+ public void display(){
+    System.out.println(" the price is " + price);
+      System.out.println(" the title is " + title);
+         System.out.println(" the auther is " + author);
+ }
+
+public static void main(String[] args){
+   Book obj = new Book();
+   obj.display();
+
+}
+ }
+
+ ------------------------
+
+ the price is 90
+ the title is  tree
+ the auther is xyz
+  ______________________________________________
+
+ class Book {
+    int roll;
+    String name;
+    String grad;
+
+    Book() {
+        roll = 90;
+        name = " xyz";
+        grad = "A";
+    }
+
+    Book(int roll , String name, String grad) {
+        this.roll = roll;
+        this.name= name;
+        this.grad = grad;
+      
+    }
+    Book( String name, int roll ,String grad) {
+        
+        this.name= name;
+        this.roll = roll;
+        this.grad = grad;
+      
+    }
+
+ public void display(){
+    System.out.println(" the roll number  is " +roll);
+      System.out.println(" the name is " + name);
+         System.out.println(" the grad is " + grad);
+ }
+
+ public void display1(){
+
+      System.out.println(" the name is " + name);
+          System.out.println(" the roll number  is " +roll);
+         System.out.println(" the grad is " + grad);
+ }
+
+public static void main(String[] args){
+   Book obj = new Book();
+   obj.display();
+ Book obj1 = new Book();
+   obj1.display1();
+
+}
+ } 
+
+
+ the roll number  is 90
+ the name is  xyz
+ the grad is A
+ the name is  xyz
+ the roll number  is 90
+ the grad is A
+______________________________________________________
+
+public class Book {
+ int balance; 
+ int acount_number;
+
+
+    // parameterized constructor
+
+ Book(int balance , int acount_number){
+   this.balance= balance;
+   this.acount_number=acount_number;
+ }
+
+     // copy constructor (CORRECT)
+
+ Book(Book original){
+   this.balance=original.balance;
+   this.acount_number=original.acount_number;
+ }
+ public void display(){
+   System.out.println(" the balance is : " + balance);
+   System.out.println(" the acount number is : " + acount_number);
+ }
+public static void main(String[] args) {
+Book obj = new Book(45,45000);
+Book obj1 = new Book(obj); // using copy constructor
+
+
+   obj.display();
+   obj1.display();
+ }
+   
+}
+
+the balance is : 45
+ the acount number is : 45000
+ the balance is : 45
+ the acount number is : 45000
+ ____________________________________________________________________________________-
+
+
+ public class Book {
+  int x;
+  int y;
+   int sum ;
+   int subtraction;
+   int divide ;
+   int multiply  ;
+  
+    Book(){
+      x = 2;
+      y = 2;
+      
+      sum =  x + y;
+      subtraction = x - y;
+       divide = x / y;
+       multiply = x * y ;
+
+    }
+    Book(int x,int y){
+      this. x = 2;
+     this. y = 2;
+    
+     sum =  x + y;
+      subtraction = x - y;
+       divide = x / y;
+       multiply = x * y ;
+
+    }
+    public void display(){
+      System.out.println(" the value of x is : " + x);
+      System.out.println(" the value of y is : " + y );
+      System.out.println(" the sum is : " + sum);
+      System.out.println(" the subraction is : " + subtraction);
+      System.out.println(" the divide is :" + divide);
+      System.out.println(" the multiply is : " + multiply);
+    }
+
+    public static void main(String[] args) {
+      Book obj = new Book( );
+      obj.display();
+}
+}
+
+the value of x is : 2
+ the value of y is : 2
+ the sum is : 4
+ the subraction is : 0
+ the divide is :1
+ the multiply is : 4
+
+____________________________________________________________________________________
+public class Book {
+  int x;
+  int y;
+   int sum ;
+   int subtraction;
+   int divide ;
+   int multiply  ;
+  
+    Book(){
+      x = 2;
+      y = 2;
+      sum =  x + y;
+      subtraction = x - y;
+       divide = x / y;
+       multiply = x * y ;
+
+    }
+    Book(int x,int y){
+      this. x = 2;
+     this. y = 2;
+    
+     sum =  x + y;
+      subtraction = x - y;
+       divide = x / y;
+       multiply = x * y ;
+
+    }
+    public void display(){
+      System.out.println(" the value of x is : " + x);
+      System.out.println(" the value of y is : " + y );
+      System.out.println(" the sum is : " + sum);
+      System.out.println(" the subraction is : " + subtraction);
+      System.out.println(" the divide is :" + divide);
+      System.out.println(" the multiply is : " + multiply);
+    }
+
+    public static void main(String[] args) {
+      Book obj = new Book( );
+      obj.display();
+}
+}
+ the value of x is : 2
+ the value of y is : 2
+ the sum is : 4
+ the subraction is : 0
+ the divide is :1
+ the multiply is : 4
+_____________________
+
+
+class se acces kiya ho toh [static ho ]
+
+______________________________________________________
+public class Utility {
+    private Utility(){
+        System.out.println(" this is a private constructor ");
+    }
+    public int squre(int x ){
+        return x*x;
+    }
+    public String display(String name){
+        return "Hellow"+name;
+    }
+    public static void main(String[] args) {
+        Utility obj =  new Utility();
+        int x = obj.squre(5);
+        System.out.println(" the squrer is : " + x);
+
+        String name = obj .display( " amit sir ");
+        System.out.println(" the name is : " + name );
+    }
+}
+
+this is a private constructor 
+ the squrer is : 25
+ the name is : Hellow amit sir 
+ -----------------------------------------------------------------------------
+   // satic karke change kiya toh object ke need nhi padhe 
+
+   public class Utility {
+    private Utility(){
+        System.out.println(" this is a private constructor ");
+    }
+    public static int squre(int x ){
+        return x*x;
+    }
+    public static String display(String name){
+        return "Hellow"+name;
+    }
+    public static void main(String[] args) {
+       // Utility obj =  new Utility();
+        int x = Utility.squre(5);
+        System.out.println(" the squrer is : " + x);
+
+        String name = Utility .display( " amit sir ");
+        System.out.println(" the name is : " + name );
+    }
+}
+
+the squrer is : 25
+ the name is : Hellow amit sir 
+
+
+ ________________________________________________________________________________________-
+
+
+
+                                 \\inhertitanc
+ inheritance := propertices ko copy krna ho toh inheritance h (propertices= data member , constructer ,acces modifier ) but kuch kuch ko copy krnae deta h 
+ // private propertices are never inherit
+ // public , protect , default
+ 
+
+// main method jaha pr h vo hi class ka naam likhege  // pata esa chalega ke 2 psvm hoga ousmain 
+y
+ they are following type  
+1> single inheritance  :  only A copy 
+
+2> multiple inheritance : A to B to C  copy 
+
+3> hierchild inheritance : A ko B or C dono use kr sakte h
+
+4> hybrid inheritance  : 
+
+----------------------------------------------------------------------------------
+// herical inhertance u=is 
+class vichle {
+
+     protected String fule = " oil";
+     protected  void strat(){
+     System.out.println(" vichel");
+     }
+}
+ class car extends vichle {
+
+ protected String file = " desial";
+ protected void carstrat(){
+    System.out.println(" car strat");
+ }
+ 
+}
+class bike extends vichle {
+
+ protected String file = " petrol ";
+ protected void bikestrat(){
+    System.out.println(" bike strat");
+ }
+ 
+}
+public class Utility {
+public static void main(String[] args) {
+    car c = new car();
+    c.carstrat();
+    c.strat();
+    System.out.println(" the car startt :  "+ c.file );
+
+     bike b = new bike();
+    b.bikestrat();
+    b.strat();
+    System.out.println(" the car startt : "+ b.file );
+}
+    
+}
+----------------------------------------------------------------\
+
+class vichle {
+
+     protected String fule = " oil";
+     protected  void strat(){
+     System.out.println(" vichel");
+     }
+}
+ class car extends vichle {
+
+ protected String file = " desial";
+ protected void carstrat(){
+    System.out.println(" car strat");
+ }
+ }
+ class bmw extends car{
+    protected String file = "XYZ";
+ protected void bmwtrat(){
+    System.out.println(" bmw strat");
+
+ }
+}
+class bike extends vichle {
+
+ protected String file = " petrol ";
+ protected void bikestrat(){
+    System.out.println(" bike strat");
+ }
+ 
+}
+public class Utility {
+public static void main(String[] args) {
+    car c = new car();
+    c.carstrat();
+    c.strat();
+    System.out.println(" the car startt :  "+ c.file );
+
+     bike b = new bike();
+    b.bikestrat();
+    b.strat();
+    System.out.println(" the car startt : "+ b.file );
+
+    bmw obj = new bmw();
+    obj.bmwtrat();
+    obj.strat();
+    System.out.println(" the car startt : "+ obj.file );
+}
+    
+}
+
+ car strat
+ vichel
+ the car startt :   desial
+ bike strat
+ vichel
+ the car startt :  petrol 
+ bmw strat
+ vichel
+ the car startt : XYZ
+---------------------------------------------------------------------------------------------------
+
+
+galat h  
+
+
+class Employe{
+    private String name;
+    private int  ;
+
+
+    public String getName(){
+        return name ;
+    }
+    public void setName(String name){
+        this. name = name ;
+    }
+    public void setAge(int age){
+        return age;
+    }
+    public void setAge(int age ){
+        if(age >0){
+            this.age=age;
+        } else {
+            System.out.println(" positive ");
+        }
+    }
+}
+public class main1 {
+
+    public static void main(String[] args) {
+        Employe emp = new Employe();
+
+         emp.setName(" AMIT SIR ");
+         emp.setAge(30);
+
+         System.out.println(" name is " + emp.getName());
+         System.out.println(" the age is : " + emp.getAge());
+    }
+}
+---------------------------------------
+
+public class main1 {
+
+    protected void add() {
+        int x = 90;
+        int y = 67;
+        System.out.println(" the sum is : " + x + y);
+    }
+
+    protected int add(int x) {
+        int y = 67;
+        return x + y;
+
+    }
+
+    protected int add(int x , int y ){
+        return x + y;
+    }
+
+    protected double add(int x, double y) {
+        return x + y;
+    }
+
+    protected double add(double y, int x) {
+        return x + y;
+    }
+
+    protected double add(double x, double y) {
+        return x + y;
+    }
+
+    public static void main(String[] args) {
+         main1 obj = new main1();
+         obj.add();
+         
+      System.out.println(" the sum is : " + obj.add(56));
+      System.out.println(" the sum is : " + obj.add(56 , 98));
+      System.out.println(" the sum is : " + obj.add(56 67.89));
+      System.out.println(" the sum is : " + obj.add(56.89 , 56));
+      System.out.println(" the sum is : " + obj.add(56.65 , 97,56));
+
+    }
+}
+
+
+
+
+class vichel{
+    protected String name = " XYZ ";
+
+}
+public class main1 extends vichel {
+    protected String name = " bmw ";
+
+    
+}
+void display(){
+    System.out.println(" child name is : " +  name );
+    System.out.println(" parent name is : " + super. name );
+}
+public static void main(String[] args) {
+    main1 obj = new main1();
+    obj.display();
+}
+------------------------------------------------------------------
+
+
+supar keyouword main humesha object ke agee banta h
+
+
+construct tin choizo se call ho sakta h 
+1 this 
+2 construct 
+3 object
+
+super se oblect nhi bana padhta : islye super likhte h 
+
+
+[static method ke samne nhi ata h]
+fineal and static anty chalte h ek jagaha ke baat krta h or ek value ke. 
+
+method can not be overide in fineal
+
+jisko override nhi krna ho ousko fineal likh date h 
+
+ ager kese ka childe class nhi banaa vhata toh ouke liye [fineal] likhe dena chaiye......
+____________________________________________________________________________________
+
+class vichel{
+    vichel(String name){
+        System.out.println(" vichel  constructor got called" + name);
+    }
+
+}
+public class main1 extends vichel{
+    main1(){
+        super(" XYZ");
+        System.out.println(" main constructoer got called ");
+    }
+
+    public static void main(String[] args) {
+        main1 obj = new main1();
+    }
+}
+
+vichel  constructor got called XYZ
+main constructoer got called 
+-____________________________________________________________________________________
+
+
+class vichel{
+    void  strat (){
+        System.out.println(" bike strat");
+    }
+
+}
+public class main1 extends vichel {
+    @Override
+    void strat(){
+        System.out.println(" car strat");
+    }
+ void callParents(){
+    super.strat();
+ }
+ public static void main(String[] args) {
+    main1 obj = new main1();
+    obj.strat();
+    obj.callParents();
+
+ }
+    
+}
+car strat
+bike strat
+ _____________________________________________________________________
+ // final keyword in felids : the value can not ne changed 
+public class main1 {
+
+     final int x = 90;
+    main1(){
+       // x =98;
+        System.out.println(" the value of x is : " + x);
+    }
+    public static void main(String[] args) {
+        main1 obj = new main1();
+    }
+}
+__________________________________________________________________

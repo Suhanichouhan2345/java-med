@@ -1,0 +1,133 @@
+                              
+                              3/12/25
+public class Main{
+    int age ;
+    String name ;
+
+public void inshilize(int age , String name ){
+    this.age = age;
+    this.name = name;
+}
+public void display(){
+    System.out.println(" name " + name);
+    System.out.println(" age " + age );
+}
+    public static void main(String[] args) {
+       Main obj = new Main();
+        obj.inshilize(18, "suhani");
+        obj.display();
+    }
+}
+----------------------------
+                            // no argumnet constructor
+public class Main {
+   int age ;
+   int work;
+
+   public void insilsizte(int age ){
+    this.age = age;
+    this.work= work;
+   }
+   public void display (){
+    System.out.println(" age " + age);
+    System.out.println(" class" + work);
+   }
+    public static void main(String[] args) {
+        Main obj = new Main();
+        obj .insilsizte( 12 );
+       obj . display();
+
+    }
+}
+--------------------------------
+
+public class Main {
+
+    int x; 
+    char ch;
+    boolean bool;
+    float f;
+    double d;
+
+    Main(){
+        x =90;
+        ch ='p';
+        bool = true;
+          f= 90.09f;
+        d =9999.999;
+
+    }
+    public void display(){
+        System.out.println(x);
+        System.out.println(ch);
+        System.out.println(bool);
+        System.out.println(f);
+        System.out.println(d);
+    }
+    
+    public static void main(String[] args) {
+        Main obj = new Main();
+        obj.display();
+    }
+}
+----
+90
+p
+true
+90.09
+9999.999
+
+[Done]
+----------------------------------------
+
+// paramertize constructor 
+
+public class Main {
+
+    int x; 
+    char ch;
+    String str;
+    boolean bool;
+    float f;
+    double d;
+  
+    Main(int x , String str){
+      this.  x = x;
+      this. str=str;
+        ch ='p';
+        bool = true;
+          f= 90.09f;
+        d =9999.999;
+
+    }
+ Main(  String str,int x){
+      this.  x = x;
+      this. str=str;
+        ch ='p';
+        bool = true;
+          f= 90.09f;
+        d =9999.999;
+
+    }
+    
+    public static void main(String[] args) {
+        Main obj = new Main( 98 , "suhani");
+       System.out.println(obj.x);
+        System.out.println(obj.str);
+        System.out.println(obj.ch);
+        System.out.println(obj.bool);
+        System.out.println(obj.f);
+        System.out.println(obj.d);
+System.out.println(" auigduoleygfhyusdg");
+
+
+         Main obj1 = new Main("suhani",34);
+       System.out.println(obj1.x);
+        System.out.println(obj1.str);
+        System.out.println(obj1.ch);
+        System.out.println(obj1.bool);
+        System.out.println(obj1.f);
+        System.out.println(obj1.d);
+    
+    }
+}
